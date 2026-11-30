@@ -1,1 +1,5 @@
-console.log(2+4)
+console.log("Hola mundo")
+console.error("un error")
+console.warn("cuidado")
+
+document.getElementById("algo").style = 'color:red;'
