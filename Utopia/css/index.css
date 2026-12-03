@@ -11,25 +11,25 @@
   --font-p-home: italic 400 1rem/1.4 "lato", sans-serif;
   --font-era-past: 400 clamp(2.5rem,5vw,4.5rem) "Cinzel", serif;
   --font-era-future: 400 clamp(2.5rem,5vw,4.5rem) "Space Grotesk", sans-serif;
-  --font-span-home: 400 .5313rem "inter", sans-serif;
+  --font-span-home: 400 .5rem/1.33333 "inter", sans-serif;
   --font-header-logo: 600 1.4375rem/0.95652 "Bodoni Moda", serif;
   --font-a-home: 500 .5rem "inter", sans-serif;
 
 
  /* ========PAST======== */
-  --font-span-past: 400 .75rem/1.33333 "lato",sans-serif;
+  --font-span-past: 400  .5rem/1.33333 "lato",sans-serif;
   --font-a-past: 400 .625rem/1.60 "lato" ,sans-serif;
   --font-h1-past: 500 clamp(2.5rem,5vw,6rem) "Cinzel", serif;
   --font-h2-past: 500 clamp(2rem,5vw,4.75rem) "Cinzel", serif;
   --font-h3-past: 500 clamp(1.125rem,5vw,1.75rem) "Cinzel", serif;
   --font-h4-past: 500 clamp(.5rem,5vw,1.25rem) "Cinzel", serif;
-  --font-p-past:  400 1.125rem/1,77778 "lato" ,sans-serif;
+  --font-p-past :  400 1.125rem/1,77778 "lato" ,sans-serif;
   --font-details-past: 500 1.0625rem  "lato",sans-serif;
 
   
 
  /* ========FUTURE======== */
-  --font-span-future: 400 .75rem/1.33333 "inter",sans-serif;
+  --font-span-future: 400 .5rem/1.33333 "inter",sans-serif;
   --font-a-future: 400 .625rem/1.60 "inter" ,sans-serif;
   --font-h1-future: 500 clamp(2rem,5vw,6rem) "Space Grotesk", sans-serif;
   --font-h2-future: 500 clamp(1.125rem,5vw,4.75rem) "Space Grotesk", sans-serif;
@@ -78,6 +78,10 @@
 
 
 
+--size-block: 60.25rem;
+--size-canvas: 90rem;
+
+
 /* Radius */
   --radius-small: .1875rem;
   --radius-pill:62.4375rem;
@@ -97,34 +101,35 @@ img {
   object-fit: cover;
 }
 
+
 .page-past{
-  --font-h1:var(var(--font-h1-past));
-  --font-h2:var(var(--font-h2-past));
-  --font-h3:var(var(--font-h3-past));
-  --font-h4:var(var(--font-h4-past));
-  --font-span:var(var(--font-span-past));
-  --font-a:var(var(--font-a-past));
+  --font-h1:var(--font-h1-past);
+  --font-h2:var(--font-h2-past);
+  --font-h3:var(--font-h3-past);
+  --font-h4:var(--font-h4-past);
+  --font-span:var(--font-span-past);
+  --font-a:var(--font-a-past);
   --font-p:var(--font-p-past);
-  --font-details:var(var(--font-details-past));
+  --font-details:var(--font-details-past);
 }
 
 .page-future{
-  --font-h1:var(var(--font-h1-future));
-  --font-h2:var(var(--font-h2-future));
-  --font-h3:var(var(--font-h3-future));
-  --font-h4:var(var(--font-h4-future));
-  --font-span:var(var(--font-span-future));
-  --font-a:var(var(--font-a-future));
+  --font-h1:var(--font-h1-future);
+  --font-h2:var(--font-h2-future);
+  --font-h3:var(--font-h3-futur);
+  --font-h4:var(--font-h4-future);
+  --font-span:var(--font-span-future);
+  --font-a:var(--font-a-future);
   --font-p:var(--font-p-future);
-  --font-details:var(var(--font-details-future));
+  --font-details:var(--font-details-future);
 }
 
 .page-home{
-  --font-h1:var(var(--font-brand));
-  --font-p:var(var(--font-p-home));
-  --font-span:var(var(--font-span-home));
-  --font-a:var(var(--font-a-home));
-  --font-h1:var(var(--font-brand));
+  --font-h1:var(--font-brand);
+  --font-p:var(--font-p-home);
+  --font-span:var(--font-span-home);
+  --font-a:var(--font-a-home);
+  --font-h1:var(--font-brand);
 }
 
 
@@ -150,9 +155,46 @@ p{
 
 a{
   font:var(--font-a);
+  color: inherit;
+  text-decoration: none;
 }
 
 span{
   font: var(--font-span);
+}
+
+
+
+
+
+ /* Home */
+
+ .header-home{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-24);
+}
+
+.home{
+  
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.home-block{
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-left__home h1{
+  font: var(--font-era-past);
+}
+
+
+.card-right__home h1{
+  font:var(--font-era-future);
+
 }
 
