@@ -124,6 +124,7 @@ img {
   --font-p:var(var(--font-p-home));
   --font-span:var(var(--font-span-home));
   --font-a:var(var(--font-a-home));
+  --font-h1:var(var(--font-brand));
 }
 
 
