@@ -2,92 +2,96 @@
 
 :root {
 
+  /*  Typography */
+  
+  /* ========HOME======== */
 
- /*  Typography */
+--font-h1-home: 500 clamp(2.5rem, 5vw, 3.5rem)/1.2 "Bodoni Moda", serif;
+--font-h2-home: 500 clamp(1.75rem, 5vw, 2.25rem)/1.25 "Bodoni Moda", serif;
+--font-h3-home: 500 1.5rem/2rem "Bodoni Moda", serif;
+--font-h4-home: 500 1.125rem/1.5rem "Bodoni Moda", serif;
 
-
- /* ========HOME======== */
-  --font-brand: 500 clamp(2.5rem,5vw,4.625rem) "Bodoni Moda", serif;
-  --font-p-home: italic 400 1rem/1.4 "lato", sans-serif;
-  --font-era-past: 400 clamp(2.5rem,5vw,4.5rem) "Cinzel", serif;
-  --font-era-future: 400 clamp(2.5rem,5vw,4.5rem) "Space Grotesk", sans-serif;
-  --font-span-home: 400 .5rem/1.33333 "inter", sans-serif;
-  --font-header-logo: 600 1.4375rem/0.95652 "Bodoni Moda", serif;
-  --font-a-home: 500 .5rem "inter", sans-serif;
+--font-body-home: 400 1rem/1.5rem "Lato", sans-serif;
+--font-small-home: 400 .875rem/1.25rem "Lato", sans-serif;
+--font-link-home: 700 .875rem/1.25rem "Lato", sans-serif;
 
 
  /* ========PAST======== */
-  --font-span-past: 400  .5rem/1.33333 "lato",sans-serif;
-  --font-a-past: 400 .625rem/1.60 "lato" ,sans-serif;
-  --font-h1-past: 500 clamp(2.5rem,5vw,6rem) "Cinzel", serif;
-  --font-h2-past: 500 clamp(2rem,5vw,4.75rem) "Cinzel", serif;
-  --font-h3-past: 500 clamp(1.125rem,5vw,1.75rem) "Cinzel", serif;
-  --font-h4-past: 500 clamp(.5rem,5vw,1.25rem) "Cinzel", serif;
-  --font-p-past :  400 1.125rem/1,77778 "lato" ,sans-serif;
-  --font-details-past: 500 1.0625rem  "lato",sans-serif;
 
+--font-h1-past: 400 clamp(2.5rem, 5vw, 3.5rem)/1.2 "Cinzel", serif;
+--font-h2-past: 400 clamp(1.75rem, 5vw, 2.25rem)/1.25 "Cinzel", serif;
+--font-h3-past: 400 1.5rem/2rem "Cinzel", serif;
+--font-h4-past: 400 1.125rem/1.5rem "Cinzel", serif;
+--font-body-past: 400 1rem/1.5rem "Lato", sans-serif;
+--font-small-past: 400 .875rem/1.25rem "Lato", sans-serif;
+--font-link-past: 700 .875rem/1.25rem "Lato", sans-serif;
   
 
  /* ========FUTURE======== */
-  --font-span-future: 400 .5rem/1.33333 "inter",sans-serif;
-  --font-a-future: 400 .625rem/1.60 "inter" ,sans-serif;
-  --font-h1-future: 500 clamp(2rem,5vw,6rem) "Space Grotesk", sans-serif;
-  --font-h2-future: 500 clamp(1.125rem,5vw,4.75rem) "Space Grotesk", sans-serif;
-  --font-h3-future: 500 clamp(1.125rem,5vw,1.75rem), "Space Grotesk", sans-serif;
-  --font-h4-future: 500 clamp(.5rem,5vw,1.25rem) "Space Grotesk", sans-serif;
-  --font-p-future:  400 1.125rem/1,77778 "inter" ,sans-serif;
-  --font-details-future: 500 1.0625rem  "inter" ,sans-serif;
+
+--font-h1-future: 500 clamp(2.5rem, 5vw, 3.5rem)/1.2 "Space Grotesk", sans-serif;
+--font-h2-future: 500 clamp(1.75rem, 5vw, 2.25rem)/1.25 "Space Grotesk", sans-serif;
+--font-h3-future: 500 1.5rem/2rem "Space Grotesk", sans-serif;
+--font-h4-future: 500 1.125rem/1.5rem "Space Grotesk", sans-serif;
+--font-body-future: 400 1rem/1.5rem "Inter", sans-serif;
+--font-small-future: 400 .875rem/1.25rem "Inter", sans-serif;
+--font-link-future: 700 .875rem/1.25rem "Inter", sans-serif;
 
 
+  /* Colors  */
 
-  /* Colors */
-  --color-white: #FFFFFF;
-  --color-black: #111111;
-  --color-brown: #4A3022;
-  --color-past-text: #241710;
-  --color-past-bg: #F1E8DA;
-  --color-future-bg: #F3F4F6;
-  --color-gold: #B89558;
-  --color-purple: #6D28D9;
-  --color-purple-light: #A855F7;
+  /* ========HOME======== */
 
+--color-bg-home:#17120F;
+--color-surface-home:#FAF7F2;
+--color-past-home:#D8C3A5;
+--color-future-home:#DDECF4;
 
-  /* ===== SPACING ===== */
+ /* ========PAST======== */
 
---space-4: .25rem;
---space-8: .5rem;
---space-12: .75rem;
---space-16: 1rem;
---space-20: 1.25rem;
---space-24: 1.5rem;
---space-32: 2rem;
---space-40: 2.5rem;
---space-48: 3rem;
---space-64: 4rem;
---space-80: 5rem;
+--color-text-past:#4A3022;
+--color-bg-past:#EEE2D1;
+--color-surface-past:#FAF7F2;
+--color-accent-past:#D8C3A5;
+
+ /* ========FUTURE======== */
+
+--color-text-future:#111111;
+--color-bg-future:#E8EDF2;
+--color-surface-future:#FFFFFF;
+--color-accent-future:#B7DAEE;
 
 
-/* ===== SECTION SPACING ===== */
+  /* Spacing */
 
---space-104: 6.5rem;
---space-112: 7rem;
---space-120: 7.5rem;
---space-128: 8rem;
---space-144: 9rem;
---space-160: 10rem;
+--space-xxs:.25rem;
+--space-xs:.5rem;
+--space-s:.75rem;
+--space-m:1rem;
+--space-l:1.5rem;
+--space-xl:2rem;
+--space-xxl:3rem;
+--space-xxxl:4rem;
+  
 
+/* Border Radius */
+--border-btn-img:.25rem;
+--border-cards-banners:12px;
 
+/* Padding */
 
---size-block: 60.25rem;
---size-canvas: 90rem;
+--padding-desktop: var(--space-xxxl) var(--space-xl);
+--padding-tablet: var(--space-xxl) var(--space-l);
+--padding-mobile: var(--space-xl) var(--space-m);
 
+/* Size Block */
 
-/* Radius */
-  --radius-small: .1875rem;
-  --radius-pill:62.4375rem;
+--block-width: 70rem;
 
 }
 
+
+                                        /*  ===========FINISH ROOT========= */
 
 * {
   padding: 0;
@@ -96,40 +100,22 @@
 }
 
 img {
-  max-width: 100%;
-  width: 100%;
-  object-fit: cover;
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
 
-
-.page-past{
-  --font-h1:var(--font-h1-past);
-  --font-h2:var(--font-h2-past);
-  --font-h3:var(--font-h3-past);
-  --font-h4:var(--font-h4-past);
-  --font-span:var(--font-span-past);
-  --font-a:var(--font-a-past);
-  --font-p:var(--font-p-past);
-  --font-details:var(--font-details-past);
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
-.page-future{
-  --font-h1:var(--font-h1-future);
-  --font-h2:var(--font-h2-future);
-  --font-h3:var(--font-h3-futur);
-  --font-h4:var(--font-h4-future);
-  --font-span:var(--font-span-future);
-  --font-a:var(--font-a-future);
-  --font-p:var(--font-p-future);
-  --font-details:var(--font-details-future);
+ul {
+    list-style: none;
 }
 
-.page-home{
-  --font-h1:var(--font-brand);
-  --font-p:var(--font-p-home);
-  --font-span:var(--font-span-home);
-  --font-a:var(--font-a-home);
-  --font-h1:var(--font-brand);
+section {
+    padding: var(--padding-desktop);
 }
 
 
@@ -149,52 +135,116 @@ h4{
   font:var(--font-h4);
 }
 
+
 p{
   font: var(--font-p);
 }
 
-a{
-  font:var(--font-a);
-  color: inherit;
-  text-decoration: none;
-}
 
 span{
   font: var(--font-span);
 }
 
-
-
-
-
- /* Home */
-
- .header-home{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: var(--space-24);
+a{
+  font: var(--font-a);
 }
 
-.home{
-  
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
+body {
+    font: var(--font-p);
+    background-color: var(--color-bg);
+    color: var(--color-text, inherit);
 }
+                
 
-.home-block{
-    display: flex;
-    justify-content: space-between;
-}
 
-.card-left__home h1{
-  font: var(--font-era-past);
+.block {
+    width: 100%;
+    max-width: var(--block-width);
+    margin-inline: auto;
 }
 
 
-.card-right__home h1{
-  font:var(--font-era-future);
 
+.page-home{
+  --font-h1:var(--font-h1-home);
+  --font-h2:var(--font-h2-home);
+  --font-h3:var(--font-h3-home);
+  --font-h4:var(--font-h4-home);
+
+  --font-p:var(--font-body-home);
+  --font-span:var(--font-small-home);
+  --font-a:var(--font-link-home);
+
+  --color-bg:var(--color-bg-home);
+  --color-surface:var(--color-surface-home);
+  --color-past:var(--color-past-home);
+  --color-future:var(--color-future-home);
 }
 
+
+ .page-past{
+  --font-h1:var(--font-h1-past);
+  --font-h2:var(--font-h2-past);
+  --font-h3:var(--font-h3-past);
+  --font-h4:var(--font-h4-past);
+
+  --font-p:var(--font-body-past);
+  --font-span:var(--font-small-past);
+  --font-a:var(--font-link-past);
+
+  --color-text: var(--color-text-past);
+  --color-bg: var(--color-bg-past);
+  --color-surface: var(--color-surface-past);
+  --color-accent: var(--color-accent-past);
+ }
+
+  .page-future{
+  --font-h1:var(--font-h1-future);
+  --font-h2:var(--font-h2-future);
+  --font-h3:var(--font-h3-future);
+  --font-h4:var(--font-h4-future);
+
+  --font-p:var(--font-body-future);
+  --font-span:var(--font-small-future);
+  --font-a:var(--font-link-future);
+
+  --color-text:var(--color-text-future);
+  --color-bg:var(--color-bg-future);
+  --color-surface:var(--color-surface-future);
+  --color-accent:var(--color-accent-future);
+ }
+
+
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs);
+    padding: var(--space-s) var(--space-l);
+    border-radius: var(--radius-btn-img);
+    font: var(--font-a);
+}
+
+
+.btn-primary {
+    background-color: var(--color-accent);
+    color: var(--color-text);
+    border: none;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-text);
+    border: 1px solid var(--color-text);
+}
+
+.btn-small {
+    padding: var(--space-xs) var(--space-m);
+}
+
+
+
+
+
+ 
