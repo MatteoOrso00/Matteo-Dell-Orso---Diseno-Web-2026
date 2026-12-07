@@ -10,7 +10,7 @@
 </head>
 
 
-<!-- Hero -->
+<!-- Header -->
 
 <body class="page-past">
     <header class="general-header">
@@ -29,28 +29,23 @@
         </nav>
     </header>
 
-
+<!-- Hero -->
 
     <main>
         <section class="catalog-hero">
             <div class="catalog-hero-block block">
-
                 <h1>Explora el pasado</h1>
                 <p>Descubre civilizaciones fascinantes y viaja a los momentos más emblemáticos de la historia.</p>
-
                 <form class="search-form">
-
                     <input type="search" name="search" placeholder="Buscar experiencias..."
                         aria-label="Buscar experiencias">
-
-                    <select name="era" aria-label="Época histórica">
+                        <select name="era" aria-label="Época histórica">
                         <option value="">Época histórica</option>
                         <option value="antigua">Edad Antigua</option>
                         <option value="medieval">Edad Media</option>
                         <option value="moderna">Edad Moderna</option>
                         <option value="contemporanea">Edad Contemporánea</option>
                     </select>
-
                     <select name="type" aria-label="Tipo de experiencia">
                         <option value="">Tipo de experiencia</option>
                         <option value="gastronomia">Gastronomía</option>
@@ -59,24 +54,21 @@
                         <option value="filosofia">Filosofía</option>
                         <option value="musica">Música</option>
                     </select>
-
-                    <button type="submit" class="btn btn-primary">
-                        Buscar
-                    </button>
-
+                    <button type="submit" class="btn btn-primary"> Buscar</button>
                 </form>
-
             </div>
         </section>
 
 
+
+<!-- Experiencias -->
 
 
 
         <section id="experiencias" class="experience">
             <div class="block-experience block">
                 <h2>Experiencias destacadas</h2>
-                <div class="cards-experience">
+                <div class="catalog-grid">
                     <div class="card-experience">
                         <picture>
                             <source srcset="media/card-desayuno.avif" type="image/avif">
@@ -91,21 +83,9 @@
                     </div>
                     <div class="card-experience">
                         <picture>
-                            <source srcset="media/einstein.avif" type="image/avif">
-                            <source srcset="media/einstein.webp" type="image/webp">
-                            <img src="media/einstein.png" alt="Clase con Einstein">
-                        </picture>
-                        <span>Berlín · 1921</span>
-                        <h3>Asiste a una clase con Albert Einstein</h3>
-                        <span>Conocimiento · 2 horas</span>
-                        <p>250 créditos / persona</p>
-                        <a href="einstein.html" class="btn btn-secondary btn-small">Ver Experincia</a>
-                    </div>
-                    <div class="card-experience">
-                        <picture>
-                            <source srcset="media/versalles.avif" type="image/avif">
-                            <source srcset="media/versalles.webp" type="image/webp">
-                            <img src="media/versalles.png" alt="Una noche en Versalles">
+                            <source srcset="media/leonardo da vinci.avif" type="image/avif">
+                            <source srcset="media/leonardo da vinci.webp" type="image/webp">
+                            <img src="media/leonardo da vinci.png" alt="Una noche en Versalles">
                         </picture>
                         <span>Versalles · 1778</span>
                         <h3>Una noche en la corte de Versalles</h3>
@@ -115,18 +95,42 @@
                     </div>
                     <div class="card-experience">
                         <picture>
-                            <source srcset="media/card-desayuno.avif" type="image/avif">
-                            <source srcset="media/card-desayuno.webp" type="image/webp">
-                            <img src="media/card-desayuno.png" alt="Desayuno en Roma">
+                            <source srcset="media/socrate.avif" type="image/avif">
+                            <source srcset="media/socrate.webp" type="image/webp">
+                            <img src="media/socrate.png" alt="Desayuno en Roma">
                         </picture>
-                        <span>Roma · 80 d. C.</span>
-                        <h3>Desayuna en la Antigua Roma</h3>
-                        <span>Gastronomía · 3 horas</span>
-                        <p>120 créditos / persona</p>
+                        <span>Atenas · 420 a. C.</span>
+                        <h3>Diálogo filosófico con Sócrates</h3>
+                        <span>Filosofía · 2 horas</span>
+                        <p>95 créditos</p>
                         <a href="roma.html" class="btn btn-secondary btn-small">Ver Experincia</a>
                     </div>
                     <div class="card-experience">
                         <picture>
+                            <source srcset="media/mozart.avif" type="image/avif">
+                            <source srcset="media/mozart.webp" type="image/webp">
+                            <img src="media/mozart.png" alt="Clase con Einstein">
+                        </picture>
+                        <span>Viena · 1785</span>
+                        <h3>Concierto privado de Mozart</h3>
+                        <span>Música · 2,5 horas</span>
+                        <p>210 créditos</p>
+                        <a href="einstein.html" class="btn btn-secondary btn-small">Ver Experincia</a>
+                    </div>
+                    <div class="card-experience">
+                        <picture>
+                            <source srcset="media/alejandria.avif" type="image/avif">
+                            <source srcset="media/alejandria.webp" type="image/webp">
+                            <img src="media/alejandria.png" alt="Una noche en Versalles">
+                        </picture>
+                        <span>Alejandría · 250 a. C.</span>
+                        <h3>Lectura en la Gran Biblioteca de Alejandría</h3>
+                        <span>Conocimiento · 5 horas</span>
+                        <p>140 créditos</p>
+                        <a href="versalles.html" class="btn btn-secondary btn-small">Ver Experincia</a>
+                    </div>
+                    <div class="card-experience">
+                        <picture>
                             <source srcset="media/einstein.avif" type="image/avif">
                             <source srcset="media/einstein.webp" type="image/webp">
                             <img src="media/einstein.png" alt="Clase con Einstein">
@@ -136,24 +140,58 @@
                         <span>Conocimiento · 2 horas</span>
                         <p>250 créditos / persona</p>
                         <a href="einstein.html" class="btn btn-secondary btn-small">Ver Experincia</a>
-                    </div>
-                    <div class="card-experience">
-                        <picture>
-                            <source srcset="media/versalles.avif" type="image/avif">
-                            <source srcset="media/versalles.webp" type="image/webp">
-                            <img src="media/versalles.png" alt="Una noche en Versalles">
-                        </picture>
-                        <span>Versalles · 1778</span>
-                        <h3>Una noche en la corte de Versalles</h3>
-                        <span>Sociedad · 1 noche</span>
-                        <p>190 créditos / persona</p>
-                        <a href="versalles.html" class="btn btn-secondary btn-small">Ver Experincia</a>
                     </div>
                 </div>
             </div>
         </section>
+
+
+<!-- Cta -->
+
+        <section class="cta">
+            <div class="cta-block block">
+                <h2>No encuentras tu aventura ideal?</h2>
+                <p>Solicita una experiencia histórica personalizada con nuestros guías especializados.</p>
+                <a href="explore-past.html" class="btn btn-primary">Descubrir mas experiencias</a>
+            </div>
+        </section>
     </main>
 
+ <footer class="footer section">
+        <div class="footer-block block">
+            <div class="footer-info">
+                <a class="logo-link" href="index.html">UTOPIA</a>
+                <p>Viajes temporales</p>
+                <p>Lo imposible también se reserva.</p>
+            </div>
+            <div class="footer-social">
+                <h4>EXPLORA</h4>
+                <ul>
+                    <li><a href="#experiencias">Experiencias</a></li>
+                    <li><a href="#como-funciona">Como Funciona</a></li>
+                    <li><a href="#preguntas-frequentes">Preguntas frequentes</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>UTOPÍA</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="past.html">Pasado</a></li>
+                    <li><a href="future.html">Futuro</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>CATÁLOGOS</h4>
+                <ul>
+                    <li><a href="explore-past.html">Pasado</a></li>
+                    <li><a href="explore-future.html">Futuro</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom block">
+            <span>© 2026 UTOPÍA</span>
+        </div>
+    </footer>
 
 
 
