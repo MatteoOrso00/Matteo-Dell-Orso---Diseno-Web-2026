@@ -54,12 +54,12 @@
 --color-surface-past:#FAF7F2;
 --color-accent-past:#D8C3A5;
 
- /* ========FUTURE======== */
+/* ======== FUTURE ======== */
 
---color-text-future:#111111;
---color-bg-future:#E8EDF2;
---color-surface-future:#FFFFFF;
---color-accent-future:#B7DAEE;
+--color-text-future: #17121F;
+--color-bg-future: #EDE8F5;
+--color-surface-future: #FAF8FF;
+--color-accent-future: #C4A7F2;
 
 
   /* Spacing */
