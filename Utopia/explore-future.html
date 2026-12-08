@@ -17,42 +17,47 @@
         <nav class="general-nav">
             <a class="logo-link" href="index.html">UTOPIA</a>
             <ul class="nav-links">
-                <li><a href="#info">Inicio</a></li>
+                <li><a href="future.html">Inicio</a></li>
                 <li><a href="#experiencias">Experiencias</a></li>
-                <li><a href="#como-funciona">Como Funciona</a></li>
-                <li><a href="#preguntas-frequentes">Preguntas</a></li>
+                <li><a href="future.html#como-funciona">Como Funciona</a></li>
+                <li><a href="future.html#preguntas-frequentes">Preguntas</a></li>
             </ul>
             <div class="toggle-nav">
-                <a href="past.html" >PASADO</a>
+                <a href="past.html">PASADO</a>
                 <a href="future.html" aria-current="page">FUTURO</a>
             </div>
         </nav>
     </header>
 
-<!-- Hero -->
+    <!-- Hero -->
 
     <main>
         <section class="catalog-hero">
             <div class="catalog-hero-block block">
                 <h1>Explora el futuro</h1>
-                <p>Descubre ciudades del mañana, colonias espaciales y aventuras que todavía no existen. Elige tu próxima experiencia imposible.</p>
+                <p>Descubre ciudades del mañana, colonias espaciales y aventuras que todavía no existen. Elige tu
+                    próxima experiencia imposible.</p>
                 <form class="search-form">
                     <input type="search" name="search" placeholder="Buscar experiencias..."
                         aria-label="Buscar experiencias">
-                        <select name="era" aria-label="Época histórica">
-                        <option value="">Época histórica</option>
-                        <option value="antigua">Edad Antigua</option>
-                        <option value="medieval">Edad Media</option>
-                        <option value="moderna">Edad Moderna</option>
-                        <option value="contemporanea">Edad Contemporánea</option>
+                    <select name="destination" aria-label="Destino">
+                        <option value="">Destino</option>
+                        <option value="marte">Marte</option>
+                        <option value="neo-tokio">Neo-Tokio</option>
+                        <option value="titan">Titán</option>
+                        <option value="kepler">Kepler-9</option>
+                        <option value="nube">Nube</option>
+                        <option value="saturno">Saturno</option>
                     </select>
+
                     <select name="type" aria-label="Tipo de experiencia">
                         <option value="">Tipo de experiencia</option>
+                        <option value="alojamiento">Alojamiento</option>
+                        <option value="ciudad">Ciudad</option>
                         <option value="gastronomia">Gastronomía</option>
-                        <option value="arte">Arte</option>
-                        <option value="ciencia">Ciencia</option>
-                        <option value="filosofia">Filosofía</option>
-                        <option value="musica">Música</option>
+                        <option value="exploracion">Exploración</option>
+                        <option value="inmersion">Inmersión</option>
+                        <option value="travesia">Travesía</option>
                     </select>
                     <button type="submit" class="btn btn-primary"> Buscar</button>
                 </form>
@@ -61,7 +66,7 @@
 
 
 
-<!-- Experiencias -->
+        <!-- Experiencias -->
 
 
 
@@ -71,76 +76,76 @@
                 <div class="catalog-grid">
                     <div class="card-experience">
                         <picture>
-                            <source srcset="media/card-desayuno.avif" type="image/avif">
-                            <source srcset="media/card-desayuno.webp" type="image/webp">
-                            <img src="media/card-desayuno.png" alt="Desayuno en Roma">
+                            <source srcset="media/marte.avif" type="image/avif">
+                            <source srcset="media/marte.webp" type="image/webp">
+                            <img src="media/marte.png" alt="Una noche en Marte">
                         </picture>
                         <span>Marte · 2140</span>
                         <h3>Una noche en Marte</h3>
                         <span>Alojamiento · 24 horas</span>
                         <p>300 créditos</p>
-                        <a href="roma.html" class="btn btn-secondary btn-small">Ver Experincia</a>
+                        <a href="marte.html" class="btn btn-secondary btn-small">Ver Experincia</a>
                     </div>
 
 
 
                     <div class="card-experience">
                         <picture>
-                            <source srcset="media/leonardo da vinci.avif" type="image/avif">
-                            <source srcset="media/leonardo da vinci.webp" type="image/webp">
-                            <img src="media/leonardo da vinci.png" alt="Una noche en Versalles">
+                            <source srcset="media/neo-tokio.avif" type="image/avif">
+                            <source srcset="media/neo-tokio.webp" type="image/webp">
+                            <img src="media/neo-tokio.png" alt="Visita Neo-Tokio en el año 3000">
                         </picture>
                         <span>Neo-Tokio · 3000</span>
                         <h3>Visita Neo-Tokio en el año 3000</h3>
                         <span>Ciudad · 6 horas</span>
                         <p>220 créditos</p>
-                        <a href="versalles.html" class="btn btn-secondary btn-small">Ver Experincia</a>
+                        <a href="tokio.html" class="btn btn-secondary btn-small">Ver Experincia</a>
                     </div>
 
 
 
                     <div class="card-experience">
                         <picture>
-                            <source srcset="media/socrate.avif" type="image/avif">
-                            <source srcset="media/socrate.webp" type="image/webp">
-                            <img src="media/socrate.png" alt="Desayuno en Roma">
+                            <source srcset="media/titan.avif" type="image/avif">
+                            <source srcset="media/titan.webp" type="image/webp">
+                            <img src="media/titan.png" alt="Cena con gravedad cero en Titán">
                         </picture>
                         <span>Titán · 2450</span>
                         <h3>Cena con gravedad cero en Titán</h3>
                         <span>Gastronomía · 2 horas</span>
                         <p>280 créditos</p>
-                        <a href="roma.html" class="btn btn-secondary btn-small">Ver Experincia</a>
+                        <a href="titan.html" class="btn btn-secondary btn-small">Ver Experincia</a>
                     </div>
 
 
 
                     <div class="card-experience">
                         <picture>
-                            <source srcset="media/mozart.avif" type="image/avif">
-                            <source srcset="media/mozart.webp" type="image/webp">
-                            <img src="media/mozart.png" alt="Clase con Einstein">
+                            <source srcset="media/kepler-2.avif" type="image/avif">
+                            <source srcset="media/kepler-2.webp" type="image/webp">
+                            <img src="media/kepler-2.png" alt="Safari geológico en Kepler-9">
                         </picture>
                         <span>Kepler-9 · 3260</span>
                         <h3>Safari geológico en Kepler-9</h3>
                         <span>Exploración · 48 horas</span>
                         <p>350 créditos</p>
-                        <a href="einstein.html" class="btn btn-secondary btn-small">Ver Experincia</a>
+                        <a href="kepler.html" class="btn btn-secondary btn-small">Ver Experincia</a>
                     </div>
 
-
+                 
 
 
                     <div class="card-experience">
                         <picture>
-                            <source srcset="media/alejandria.avif" type="image/avif">
-                            <source srcset="media/alejandria.webp" type="image/webp">
-                            <img src="media/alejandria.png" alt="Una noche en Versalles">
+                            <source srcset="media/nube.avif" type="image/avif">
+                            <source srcset="media/nube.webp" type="image/webp">
+                            <img src="media/nube.png" alt="Inmersión en la Nube de Conciencia">
                         </picture>
                         <span>Nube · 2800</span>
                         <h3>Inmersión en la Nube de Conciencia</h3>
                         <span>Inmersión · 3 horas</span>
                         <p>190 créditos</p>
-                        <a href="versalles.html" class="btn btn-secondary btn-small">Ver Experincia</a>
+                        <a href="nube.html" class="btn btn-secondary btn-small">Ver Experincia</a>
                     </div>
 
 
@@ -148,33 +153,33 @@
 
                     <div class="card-experience">
                         <picture>
-                            <source srcset="media/einstein.avif" type="image/avif">
-                            <source srcset="media/einstein.webp" type="image/webp">
-                            <img src="media/einstein.png" alt="Clase con Einstein">
+                            <source srcset="media/crucero.avif" type="image/avif">
+                            <source srcset="media/crucero.webp" type="image/webp">
+                            <img src="media/crucero.png" alt="Crucero estelar por Saturno">
                         </picture>
                         <span>Saturno · 3120</span>
                         <h3>Crucero estelar por Saturno</h3>
                         <span>Travesía · 72 horas</span>
                         <p>500 créditos</p>
-                        <a href="einstein.html" class="btn btn-secondary btn-small">Ver Experincia</a>
+                        <a href="crucero.html" class="btn btn-secondary btn-small">Ver Experincia</a>
                     </div>
                 </div>
             </div>
         </section>
 
 
-<!-- Cta -->
+        <!-- Cta -->
 
         <section class="cta">
             <div class="cta-block block">
                 <h2>No encuentras tu aventura del futuro?</h2>
                 <p>Explora más experiencias y descubre destinos que todavía no puedes imaginar.</p>
-                <a href="explore-past.html" class="btn btn-primary">Descubrir mas experiencias</a>
+                  <a href="#experiencias" class="btn btn-primary">Ver todas las experiencias</a>
             </div>
         </section>
     </main>
 
- <footer class="footer section">
+    <footer class="footer section">
         <div class="footer-block block">
             <div class="footer-info">
                 <a class="logo-link" href="index.html">UTOPIA</a>
@@ -185,8 +190,8 @@
                 <h4>EXPLORA</h4>
                 <ul>
                     <li><a href="#experiencias">Experiencias</a></li>
-                    <li><a href="#como-funciona">Como Funciona</a></li>
-                    <li><a href="#preguntas-frequentes">Preguntas frequentes</a></li>
+                    <li><a href="future.html#como-funciona">Como Funciona</a></li>
+                    <li><a href="future.html#preguntas-frequentes">Preguntas frequentes</a></li>
                 </ul>
             </div>
             <div class="footer-social">
