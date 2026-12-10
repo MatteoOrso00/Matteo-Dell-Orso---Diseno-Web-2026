@@ -46,6 +46,8 @@
 --color-surface-home:#FAF7F2;
 --color-past-home:#D8C3A5;
 --color-future-home:#DDECF4;
+--color-shadow-home: rgba(0, 0, 0, 0.6);
+--color-divider-home: rgba(255, 255, 255, 0.3);
 
  /* ========PAST======== */
 
@@ -232,19 +234,19 @@ body {
     font: var(--font-a);
 }
 
-.btn-primary {
+.btn--primary {
     background-color: var(--color-accent);
     color: var(--color-text);
     border: none;
 }
 
-.btn-secondary {
+.btn--secondary {
     background-color: transparent;
     color: var(--color-text);
     border: 1px solid var(--color-text);
 }
 
-.btn-small {
+.btn--small {
     padding: var(--space-xs) var(--space-m);
 }
 
@@ -313,7 +315,7 @@ border-radius: var(--border-cards-banners);
 
 .title-past,
 .title-future {
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+    text-shadow: 0 2px 8px var(--color-shadow-home);
 }
 
 .cards-choice {
@@ -336,7 +338,7 @@ border-radius: var(--border-cards-banners);
 .choice-past {
     align-items: center;
     text-align: center;
-    border-right: 1px solid rgba(255, 255, 255, 0.3);
+    border-right: 1px solid var(--color-divider-home);
 }
 
 .choice-future {
@@ -350,7 +352,7 @@ border-radius: var(--border-cards-banners);
 /* hero */
 
 
-.general-header{
+.header{
   display: flex;
   padding: var(--space-m) var(--space-xl);
   flex-direction: column;
@@ -360,7 +362,7 @@ border-radius: var(--border-cards-banners);
   border-bottom: .0625rem solid var(--color-accent);
   background: var(--color-surface);
 }
-.general-nav {
+.header__nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -373,14 +375,14 @@ border-radius: var(--border-cards-banners);
     align-items: start;
 }
 
-.nav-links{
+.header__links{
     display: flex;
     align-items: center;
     gap: var(--space-m);
 }
 
 
-.toggle-nav{
+.era-switch{
 display: flex;
 align-items: center;
 padding: var(--space-xxs);
@@ -390,13 +392,13 @@ background: var(--color-text);
 gap: var(--space-xxs);
 }
 
-.toggle-nav a {
+.era-switch a {
     color: var(--color-surface);
     padding: var(--space-xs) var(--space-m);
     border-radius: var(--border-toogle);
 }
 
-.toggle-nav a[aria-current="page"] {
+.era-switch a[aria-current="page"] {
     background-color: var(--color-accent);
     color: var(--color-text);
 }
