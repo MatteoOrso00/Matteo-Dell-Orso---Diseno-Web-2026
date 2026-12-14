@@ -485,16 +485,20 @@ button {
 
 /* INTRO-PAST */
 /* hero */
+
 .header {
     display: flex;
     padding: var(--space-m) var(--space-xl);
     flex-direction: column;
     align-items: center;
-    gap: var(--space-m) ;
+    gap: var(--space-m);
+
     border-bottom: .0625rem solid var(--color-accent);
     background: var(--color-surface);
 
     position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .header__nav {
