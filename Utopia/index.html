@@ -1,37 +1,123 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+    <title>UTOPÍA | Viajes en el tiempo</title>
+    <meta name="description"
+        content="Descubre UTOPÍA, una agencia de viajes en el tiempo. Explora el pasado y el futuro a través de experiencias únicas.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="UTOPÍA | Viajes en el tiempo">
+    <meta property="og:description" content="Lo imposible también se reserva. Descubre el pasado y el futuro.">
+    <meta property="og:image"
+        content="https://raw.githubusercontent.com/MatteoOrso00/Matteo-Dell-Orso---Diseno-Web-2026/main/Utopia/media/home.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="">
+    <meta name="twitter:title" content="UTOPÍA | Viajes en el tiempo">
+    <meta name="twitter:description" content="Lo imposible también se reserva. Descubre el pasado y el futuro.">
+    <meta name="twitter:image"
+        content="https://raw.githubusercontent.com/MatteoOrso00/Matteo-Dell-Orso---Diseno-Web-2026/main/Utopia/media/home.png">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
+    <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
 </head>
+
 <body class="page-home">
-    <header class="header--home">
+    <header class="header-home">
         <span>ARCHIVO TEMPORAL</span>
         <span>PORTAL SINCRONIZADO</span>
         <span>ES</span>
     </header>
 
-    <section class="home section">
-        <div class="home__block">
-            <div class="home__title">
-                <h1>UTOPIA</h1>
-                <p>Lo imposible tambien se reserva</p>
-                <p>A donde quieres ir?</p>
+    <main>
+        <section class="home section">
+            <div class="home__block">
+                <div class="home__title">
+                    <h1>UTOPÍA</h1>
+                    <p class="home__subtitle">Lo imposible también se reserva</p>
+                    <p class="home__question">¿Adónde quieres ir?</p>
+                </div>
+                <nav class="home__choices" aria-label="Exploración temporal">
+
+                    <div class="home__choice home__choice--past">
+
+                        <a href="past.html" class="home__area-link" aria-label="Explorar el pasado"></a>
+                        <span>Origen · Memoria · Legado</span>
+                        <h2 class="home__heading home__heading--past">PASADO</h2>
+                        <div class="home__experiences">
+                            <a href="roma.html" class="home-card home-card--first ">
+                                <picture>
+                                    <source srcset="media/foro-romano.avif" type="image/avif">
+                                    <source srcset="media/foro-romano.webp" type="image/webp">
+                                    <img src="media/foro-romano.png" alt="Foro de la Antigua Roma">
+                                </picture>
+                                <h3 class="home-card__title">Desayuna en la Antigua Roma</h3>
+                            </a>
+                            <a href="leonardo-da-vinci.html" class="home-card home-card--second">
+                                <picture>
+                                    <source srcset="media/leonardo-da-vinci.avif" type="image/avif">
+                                    <source srcset="media/leonardo-da-vinci.webp" type="image/webp">
+                                    <img src="media/leonardo-da-vinci.png" alt="Taller de pintura de Leonardo da Vinci">
+                                </picture>
+                                <h3 class="home-card__title">Tarde de pintura con Da Vinci</h3>
+                            </a>
+                            <a href="socrate.html" class="home-card home-card--third">
+                                <picture>
+                                    <source srcset="media/socrate.avif" type="image/avif">
+                                    <source srcset="media/socrate.webp" type="image/webp">
+                                    <img src="media/socrate.png" alt="Diálogo filosófico con Sócrates">
+                                </picture>
+                                <h3 class="home-card__title">Diálogo filosófico con Sócrates</h3>
+                            </a>
+                        </div>
+                        <a href="past.html" class="home__link">
+                            <i class="ri-arrow-left-line" aria-hidden="true"></i>
+                            Explorar el pasado
+                        </a>
+                    </div>
+                    <div class="home__choice home__choice--future">
+
+                        <a href="future.html" class="home__area-link" aria-label="Explorar el futuro"></a>
+                        <span>Horizonte · Innovación · Infinito</span>
+                        <h2 class="home__heading home__heading--future">FUTURO</h2>
+                        <div class="home__experiences">
+                            <a href="marte.html" class="home-card home-card--first">
+                                <picture>
+                                    <source srcset="media/marte.avif" type="image/avif">
+                                    <source srcset="media/marte.webp" type="image/webp">
+                                    <img src="media/marte.png" alt="Una noche en Marte">
+                                </picture>
+                                <h3 class="home-card__title">Una noche en Marte</h3>
+                            </a>
+                            <a href="tokio.html" class="home-card home-card--second">
+                                <picture>
+                                    <source srcset="media/neo-tokio.avif" type="image/avif">
+                                    <source srcset="media/neo-tokio.webp" type="image/webp">
+                                    <img src="media/neo-tokio.png" alt="Visita Neo-Tokio en el año 3000">
+                                </picture>
+                                <h3 class="home-card__title">Visita Neo-Tokio en el año 3000</h3>
+                            </a>
+                            <a href="kepler.html" class="home-card home-card--third">
+                                <picture>
+                                    <source srcset="media/kepler-safari.avif" type="image/avif">
+                                    <source srcset="media/kepler-safari.webp" type="image/webp">
+                                    <img src="media/kepler-safari.png" alt="Safari geológico en Kepler-9">
+                                </picture>
+                                <h3 class="home-card__title">Safari geológico en Kepler-9</h3>
+                            </a>
+                        </div>
+                        <a href="future.html" class="home__link">
+                            Explorar el futuro
+                            <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                </nav>
             </div>
-            <div class="home__choices">
-            <a href="past.html" class="home__choice home__choice--past">
-                <span>Origen - Memoria - Legado</span>
-                <h2 class="home__heading home__heading--past">PASADO</h2>
-            </a>
-             <a href="future.html" class="home__choice home__choice--future">
-                <span>Horizonte - Innovacion - Infinito</span>
-                <h2 class="home__heading home__heading--future">FUTURO</h2> 
-             </a>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 </body>
+
 </html>
