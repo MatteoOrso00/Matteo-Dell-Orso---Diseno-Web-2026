@@ -743,7 +743,7 @@ button {
 }
 
 .faq__item[open] summary::after {
-    content: "âˆ’";
+    content: "-";
 }
 
 /* how-it-works */
