@@ -27,7 +27,7 @@
 
 
 <!-- Header -->
-
+<script defer src="js/index.js"></script>
 <body class="page-past">
     <header class="header">
         <nav class="header__nav">
@@ -55,7 +55,7 @@
 
                 <!-- PEC5: Implementación de la búsqueda y los filtros de experiencias mediante JavaScript -->
                 <form class="search-form">
-                    <input type="search" name="search" placeholder="Buscar experiencias..."
+                    <input type="search" name ="search" placeholder="Buscar experiencias..."
                         aria-label="Buscar experiencias">
                     <select name="era" aria-label="Época histórica">
                         <option value="">Época histórica</option>
@@ -87,7 +87,7 @@
             <div class="experience__block block">
                 <h2>Experiencias destacadas</h2>
                 <div class="catalog-grid">
-                    <a href="roma.html" class="card-experience">
+                        <a href="roma.html" class="card-experience" data-era="antigua" data-type="gastronomia">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
@@ -112,7 +112,7 @@
                         </span>
 
                     </a>
-                    <a href="leonardo-da-vinci.html" class="card-experience">
+                    <a href="leonardo-da-vinci.html" class="card-experience" data-era="moderna" data-type="arte">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
@@ -133,7 +133,7 @@
                         <p>180 créditos</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="socrate.html" class="card-experience">
+                    <a href="socrate.html" class="card-experience" data-era="antigua" data-type="filosofia">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
@@ -154,7 +154,7 @@
                         <p>95 créditos</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="mozart.html" class="card-experience">
+                    <a href="mozart.html" class="card-experience" data-era="moderna" data-type="musica">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
@@ -175,7 +175,7 @@
                         <p>210 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="alejandria.html" class="card-experience">
+                    <a href="alejandria.html" class="card-experience" data-era="antigua" data-type="conocimiento">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
@@ -197,7 +197,7 @@
                         <p>140 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="einstein.html" class="card-experience">
+                    <a href="einstein.html" class="card-experience" data-era="contemporanea" data-type="conocimiento">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
@@ -269,9 +269,6 @@
             <span>© 2026 UTOPÍA</span>
         </div>
     </footer>
-
-
-
 </body>
-
 </html>
+
