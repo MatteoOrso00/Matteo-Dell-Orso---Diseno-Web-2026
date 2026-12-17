@@ -12,22 +12,22 @@
     <meta property="og:url" content="https://utopia-cei.vercel.app/explore-past.html">
     <meta property="og:title" content="UTOPÍA | Catálogo del pasado">
     <meta property="og:description" content="Descubre civilizaciones fascinantes y vive la historia.">
-    <meta property="og:image"
-        content="https://utopia-cei.vercel.app/media/hero-past.png">
+    <meta property="og:image" content="https://utopia-cei.vercel.app/media/hero-past.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://utopia-cei.vercel.app/explore-past.html">
     <meta name="twitter:title" content="UTOPÍA | Catálogo del pasado">
     <meta name="twitter:description" content="Descubre civilizaciones fascinantes y vive la historia.">
-    <meta name="twitter:image"
-        content="https://utopia-cei.vercel.app/media/hero-past.png">
+    <meta name="twitter:image" content="https://utopia-cei.vercel.app/media/hero-past.png">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
 </head>
 
 
 <!-- Header -->
-<script defer src="js/index.js"></script>
+
+
 <body class="page-past">
     <header class="header">
         <nav class="header__nav">
@@ -55,12 +55,11 @@
 
                 <!-- PEC5: Implementación de la búsqueda y los filtros de experiencias mediante JavaScript -->
                 <form class="search-form">
-                    <input type="search" name ="search" placeholder="Buscar experiencias..."
+                    <input type="search" name="search" placeholder="Buscar experiencias..."
                         aria-label="Buscar experiencias">
                     <select name="era" aria-label="Época histórica">
                         <option value="">Época histórica</option>
                         <option value="antigua">Edad Antigua</option>
-                        <option value="medieval">Edad Media</option>
                         <option value="moderna">Edad Moderna</option>
                         <option value="contemporanea">Edad Contemporánea</option>
                     </select>
@@ -68,9 +67,9 @@
                         <option value="">Tipo de experiencia</option>
                         <option value="gastronomia">Gastronomía</option>
                         <option value="arte">Arte</option>
-                        <option value="ciencia">Ciencia</option>
                         <option value="filosofia">Filosofía</option>
                         <option value="musica">Música</option>
+                        <option value="conocimiento">Conocimiento</option>
                     </select>
                     <button type="submit" class="btn btn--primary"> Buscar</button>
                 </form>
@@ -87,7 +86,7 @@
             <div class="experience__block block">
                 <h2>Experiencias destacadas</h2>
                 <div class="catalog-grid">
-                        <a href="roma.html" class="card-experience" data-era="antigua" data-type="gastronomia">
+                    <a href="roma.html" class="card-experience" data-era="antigua" data-type="gastronomia">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
@@ -270,5 +269,5 @@
         </div>
     </footer>
 </body>
-</html>
 
+</html>

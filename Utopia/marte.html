@@ -23,6 +23,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" type="image/svg+xml" href="media/utopia-favicon.svg">
+    <script defer src="js/index.js"></script>
 </head>
 
 
@@ -255,7 +256,7 @@
 
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
 
-                    <form class="reservation-form" action="ticket-marte.html">
+                    <form class="reservation-form" action="ticket-marte.html" data-price="300">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -275,8 +276,8 @@
                         </div>
                         <div class="reservation-summary">
                             <div class="reservation-summary__item">
-                                <span>300 créditos × 2</span>
-                                <p>600 créditos</p>
+                                <span class="reservation-summary__calculation">300 créditos × 2</span>
+                                <p class="reservation-summary__total">600 créditos</p>
                             </div>
                             <div class="reservation-summary__item">
                                 <span>Traslado interplanetario</span>
@@ -284,7 +285,7 @@
                             </div>
                             <div class="reservation-summary__item">
                                 <span>Total</span>
-                                <p>600 créditos</p>
+                                <p class="reservation-summary__total">600 créditos</p>
                             </div>
                             <button type="submit" class="btn btn--primary">
                                 Confirmar reserva

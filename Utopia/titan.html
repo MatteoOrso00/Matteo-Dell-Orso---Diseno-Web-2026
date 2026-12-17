@@ -25,6 +25,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
+    <script defer src="js/index.js"></script>
 </head>
 
 <body class="page-future">
@@ -235,7 +236,7 @@
                     <p class="detail__reservation-price">Desde 280 créditos por persona</p>
                     <p><i class="ri-star-fill"></i> 4,9 · 116 reseñas</p>
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
-                    <form class="reservation-form" action="ticket-titan.html">
+                    <form class="reservation-form" action="ticket-titan.html" data-price="280">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -255,8 +256,8 @@
                         </div>
                         <div class="reservation-summary">
                             <div class="reservation-summary__item">
-                                <span>280 créditos × 2</span>
-                                <p>560 créditos</p>
+                                <span class="reservation-summary__calculation">280 créditos × 2</span>
+                                <p class="reservation-summary__total">560 créditos</p>
                             </div>
                             <div class="reservation-summary__item">
                                 <span>Protección temporal</span>
@@ -264,7 +265,7 @@
                             </div>
                             <div class="reservation-summary__item">
                                 <span>Total</span>
-                                <p>560 créditos</p>
+                                <p class="reservation-summary__total">560 créditos</p>
                             </div>
                             <button type="submit" class="btn btn--primary">
                                 Confirmar reserva

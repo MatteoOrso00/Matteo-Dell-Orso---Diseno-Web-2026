@@ -23,6 +23,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
+    <script defer src="js/index.js"></script>
 </head>
 
 <body class="page-past">
@@ -79,7 +80,7 @@
                     <div class="ticket__info">
                         <div class="ticket__item">
                             <span>Viajero</span>
-                            <p>Alejandro Morales</p>
+                            <p class="ticket__name">Alejandro Morales</p>
                         </div>
                         <div class="ticket__item">
                             <span>Código de reserva</span>
@@ -91,7 +92,7 @@
                         </div>
                         <div class="ticket__item">
                             <span>Participantes</span>
-                            <p>2 personas</p>
+                            <p class="ticket__travelers">2 personas</p>
                         </div>
                         <div class="ticket__item">
                             <span>Destino temporal</span>
@@ -99,7 +100,7 @@
                         </div>
                         <div class="ticket__item">
                             <span>Fecha de salida</span>
-                            <p>15/03/2027 · Turno matutino</p>
+                            <p class="ticket__date">15/03/2027 · Turno matutino</p>
                         </div>
                         <div class="ticket__item">
                             <span>Duración</span>
@@ -115,13 +116,13 @@
                         </div>
                         <div class="ticket__item">
                             <span>Total</span>
-                            <p>280 créditos</p>
+                            <p class="ticket__total" data-price="140">280 créditos</p>
                         </div>
                     </div>
                     <!-- PEC5: Implementación de la descarga y la opción de compartir el billete mediante JavaScript -->
                     <div class="ticket__actions">
-                        <button type="button" class="btn btn--secondary btn--small">Descargar</button>
-                        <button type="button" class="btn btn--secondary btn--small">Compartir</button>
+                        <button type="button" class="btn btn--secondary btn--small ticket__download">Descargar</button>
+                        <button type="button" class="btn btn--secondary btn--small ticket__share">Compartir</button>
                         <a href="explore-past.html" class="btn btn--primary">Explorar más experiencias</a>
                     </div>
                 </div>

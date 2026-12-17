@@ -21,6 +21,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" type="image/svg+xml" href="media/utopia-favicon.svg">
+    <script defer src="js/index.js"></script>
 </head>
 
 <!-- Header -->
@@ -81,7 +82,7 @@
 
                         <div class="ticket__item">
                             <span>Viajero</span>
-                            <p>Alejandro Morales</p>
+                            <p class="ticket__name">Alejandro Morales</p>
                         </div>
 
                         <div class="ticket__item">
@@ -95,7 +96,7 @@
                         </div>
                         <div class="ticket__item">
                             <span>Participantes</span>
-                            <p>2 personas</p>
+                            <p class="ticket__travelers">2 personas</p>
                         </div>
                         <div class="ticket__item">
                             <span>Destino temporal</span>
@@ -103,7 +104,7 @@
                         </div>
                         <div class="ticket__item">
                             <span>Fecha de salida</span>
-                            <p>12/10/2027 · Turno A</p>
+                            <p class="ticket__date">12/10/2027 · Turno A</p>
                         </div>
                         <div class="ticket__item">
                             <span>Duración</span>
@@ -119,14 +120,14 @@
                         </div>
                         <div class="ticket__item">
                             <span>Total</span>
-                            <p>600 créditos</p>
+                            <p class="ticket__total" data-price="300">600 créditos</p>
                         </div>
                     </div>
                     <!-- PEC5: Implementación de la descarga y la opción de compartir el billete mediante JavaScript -->
 
                     <div class="ticket__actions">
-                        <button type="button" class="btn btn--secondary btn--small">Descargar</button>
-                        <button type="button" class="btn btn--secondary btn--small">Compartir</button>
+                        <button type="button" class="btn btn--secondary btn--small ticket__download">Descargar</button>
+                        <button type="button" class="btn btn--secondary btn--small ticket__share">Compartir</button>
                         <a href="explore-future.html" class="btn btn--primary">Explorar más experiencias</a>
                     </div>
                 </div>

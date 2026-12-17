@@ -13,17 +13,16 @@
     <meta property="og:title" content="UTOPÍA | Desayuna en la Antigua Roma">
     <meta property="og:description"
         content="Vive una experiencia gastronómica única en el corazón de la Roma Imperial.">
-    <meta property="og:image"
-        content="https://utopia-cei.vercel.app/media/foro-romano.png">
+    <meta property="og:image" content="https://utopia-cei.vercel.app/media/foro-romano.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://utopia-cei.vercel.app/roma.html">
     <meta name="twitter:title" content="UTOPÍA | Desayuna en la Antigua Roma">
     <meta name="twitter:description"
         content="Vive una experiencia gastronómica única en el corazón de la Roma Imperial.">
-    <meta name="twitter:image"
-        content="https://utopia-cei.vercel.app/media/foro-romano.png">
+    <meta name="twitter:image" content="https://utopia-cei.vercel.app/media/foro-romano.png">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
 </head>
 
@@ -245,7 +244,7 @@
                     <p class="detail__reservation-price">Desde 120 créditos por persona</p>
                     <p><i class="ri-star-fill"></i> 4,8 · 128 reseñas</p>
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
-                    <form class="reservation-form" action="ticket-roma.html">
+                    <form class="reservation-form" action="ticket-roma.html" data-price="120">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -265,8 +264,8 @@
                         </div>
                         <div class="reservation-summary">
                             <div class="reservation-summary__item">
-                                <span>120 créditos × 2</span>
-                                <p>240 créditos</p>
+                                <span class="reservation-summary__calculation">120 créditos × 2</span>
+                                <p class="reservation-summary__total">240 créditos</p>
                             </div>
                             <div class="reservation-summary__item">
                                 <span>Protección temporal</span>
@@ -274,7 +273,7 @@
                             </div>
                             <div class="reservation-summary__item">
                                 <span>Total</span>
-                                <p>240 créditos</p>
+                                <p class="reservation-summary__total">240 créditos</p>
                             </div>
                             <button type="submit" class="btn btn--primary">
                                 Confirmar reserva

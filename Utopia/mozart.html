@@ -23,6 +23,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
+    <script defer src="js/index.js"></script>
 </head>
 
 <body class="page-past">
@@ -229,7 +230,7 @@
                     <p class="detail__reservation-price">Desde 210 créditos por persona</p>
                     <p><i class="ri-star-fill"></i> 4,9 · 128 reseñas</p>
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
-                    <form class="reservation-form" action="ticket-mozart.html">
+                    <form class="reservation-form" action="ticket-mozart.html" data-price="210">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -249,8 +250,8 @@
                         </div>
                         <div class="reservation-summary">
                             <div class="reservation-summary__item">
-                                <span>210 créditos × 2</span>
-                                <p>420 créditos</p>
+                                <span class="reservation-summary__calculation">210 créditos × 2</span>
+                                <p class="reservation-summary__total">420 créditos</p>
                             </div>
                             <div class="reservation-summary__item">
                                 <span>Protección temporal</span>
@@ -258,7 +259,7 @@
                             </div>
                             <div class="reservation-summary__item">
                                 <span>Total</span>
-                                <p>420 créditos</p>
+                                <p class="reservation-summary__total">420 créditos</p>
                             </div>
                             <button type="submit" class="btn btn--primary">
                                 Confirmar reserva
