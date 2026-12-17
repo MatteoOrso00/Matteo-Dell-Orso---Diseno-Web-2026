@@ -44,14 +44,17 @@ let imageInput = document.getElementById('image-url')
 let uploadButton = document.getElementById('upload')
 let galleryGrid = document.getElementById('gallery-grid')
 
-let gallery = []
+let gallery =JSON.parse(localStorage.getItem('saved-gallery'))  || []
+createGallery() 
 
 uploadButton.form.addEventListener('submit', (e) => {
     e.preventDefault()
 
     const imageUrl = imageInput.value.trim()
+
     if (imageInput.value !== '') {
-        gallery.push(imageUrl)
+        gallery.push(imageInput.value)
+        localStorage.setItem('saved-gallery', JSON.stringify(gallery))
         createGallery()
     } else {
         alert('Introduce la URL de una imagen')
