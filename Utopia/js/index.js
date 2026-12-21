@@ -100,7 +100,7 @@ const ticketDate = document.querySelector(".ticket__date");
 const ticketTotal = document.querySelector(".ticket__total");
 
 if (ticketName) {
-    const params = new URLSearchParams(window.location.search);
+    const params = new URLSearchParams(window.location.search);     // Con ayuda de la IA he utilizado URLSearchParams para recuperar los datos del formulario desde la URL.
 
     const name = params.get("name");
     const travelers = Number(params.get("travelers"));
@@ -119,7 +119,11 @@ if (ticketName) {
     }
 }
 
+
+
+
 // Descargar billete
+// He consultado a la IA para saber cómo imprimir el billete o guardarlo como PDF mediante window.print().
 
 const downloadButton = document.querySelector(".ticket__download");
 
@@ -129,7 +133,9 @@ if (downloadButton) {
     });
 }
 
+
 // Compartir billete
+// He consultado a la IA para saber cómo copiar la URL del billete al portapapeles mediante navigator.clipboard.
 
 const shareButton = document.querySelector(".ticket__share");
 
