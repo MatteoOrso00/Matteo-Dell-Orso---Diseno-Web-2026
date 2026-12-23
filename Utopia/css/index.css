@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap');
-
 :root {
     /* Typography */
     /* ========HOME======== */
@@ -242,6 +240,10 @@ button {
         transform: translateY(-0.2rem);
     }
 
+    &:active {
+        transform: scale(0.97);
+    }
+
     &.btn--primary {
         background-color: var(--color-accent);
         color: var(--color-text);
@@ -276,7 +278,7 @@ button {
 }
 
 .home {
-    background-image: url(../media/home.png);
+    background-image: url(../media/home.webp);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -325,6 +327,10 @@ button {
 
     &:hover {
         transform: translateY(-0.25rem);
+    }
+
+    &:active {
+        transform: scale(0.97);
     }
 }
 
@@ -380,6 +386,10 @@ button {
                 transform: translateY(-0.5rem) scale(1.1);
                 transition-delay: 0s;
                 z-index: 1;
+            }
+
+            &:active {
+                transform: translateY(-0.25rem) scale(1.05);
             }
         }
     }
@@ -498,7 +508,7 @@ button {
 
     position: sticky;
     top: 0;
-    z-index: 100;
+    z-index: 10;
 }
 
 .header__nav {
@@ -512,6 +522,15 @@ button {
 .logo-link {
     font: var(--font-h3-home);
     align-items: start;
+    transition: opacity 0.3s ease;
+
+    &:hover {
+        opacity: 0.8;
+    }
+
+    &:active {
+        opacity: 0.6;
+    }
 }
 
 .header__links {
@@ -537,6 +556,10 @@ button {
     &:hover::after {
         width: 100%;
     }
+
+    &:active {
+        opacity: 0.7;
+    }
 }
 
 .era-switch {
@@ -560,12 +583,34 @@ button {
     &:hover {
         transform: scale(1.05);
     }
+
+    &:active {
+        transform: scale(0.95);
+    }
 }
 
 .era-switch a[aria-current="page"],
 .era-switch a[aria-current="true"] {
     background-color: var(--color-accent);
     color: var(--color-text);
+}
+
+.header__toggle {
+    display: none;
+    padding: var(--space-xxs);
+    border: none;
+    background: none;
+    color: var(--color-text);
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+
+    &:hover {
+        transform: scale(1.1);
+    }
+
+    &:active {
+        transform: scale(0.9);
+    }
 }
 
 .hero {
@@ -657,6 +702,10 @@ button {
             transform: translateX(-100%);
         }
     }
+
+    &:active {
+        transform: translateY(-0.25rem);
+    }
 }
 
 .card-experience img {
@@ -718,6 +767,10 @@ button {
 
     &:hover {
         background-color: var(--color-accent);
+    }
+
+    &:active {
+        opacity: 0.8;
     }
 }
 
@@ -846,6 +899,10 @@ button {
     &:hover::after {
         width: 100%;
     }
+
+    &:active {
+        opacity: 0.7;
+    }
 }
 
 .footer__bottom {
@@ -900,7 +957,11 @@ button {
                 box-shadow 0.3s ease;
 
     &:hover {
-        border-color: var(--color-text);
+        box-shadow: 0 0 0.25rem var(--color-accent);
+    }
+
+    &:active {
+        border-color: var(--color-accent);
     }
 
     &:focus {
@@ -967,6 +1028,15 @@ button {
     align-self: flex-start;
     gap: var(--space-xs);
     color: var(--color-accent);
+    transition: gap 0.3s ease;
+
+    &:hover {
+        gap: var(--space-s);
+    }
+
+    &:active {
+        opacity: 0.7;
+    }
 }
 
 .hero-detail__item span {
@@ -1378,11 +1448,20 @@ button {
     }
 
     .header__links {
+        display: none;
         order: 1;
         width: 100%;
-        justify-content: center;
-        flex-wrap: wrap;
+        flex-direction: column;
         gap: var(--space-s);
+        padding-top: var(--space-s);
+    }
+
+    .header--open .header__links {
+        display: flex;
+    }
+
+    .header__toggle {
+        display: flex;
     }
 
     .era-switch a {
@@ -1399,7 +1478,7 @@ button {
     }
 
     .home {
-        background-image: url(../media/home-mobile.png);
+        background-image: url(../media/home-mobile.webp);
     }
 
     .home__block {

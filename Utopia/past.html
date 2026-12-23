@@ -20,6 +20,10 @@
     <meta name="title" content="UTOPÍA | Viajes al pasado">
     <meta name="description"
         content="Viaja al pasado con UTOPÍA. Descubre civilizaciones antiguas, conoce personajes históricos y vive experiencias únicas a través del tiempo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
@@ -31,17 +35,20 @@
 <body class="page-past">
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="#info">Inicio</a></li>
-                <li><a href="#experiencias">Experiencias</a></li>
-                <li><a href="#como-funciona">Cómo funciona</a></li>
-                <li><a href="#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="#info" title="Volver al inicio de la página">Inicio</a></li>
+                <li><a href="#experiencias" title="Ir a las experiencias destacadas">Experiencias</a></li>
+                <li><a href="#como-funciona" title="Ver cómo funcionan los viajes en el tiempo">Cómo funciona</a></li>
+                <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html" aria-current="page">PASADO</a>
-                <a href="future.html">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado" aria-current="page">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
 
@@ -55,7 +62,7 @@
                     <h1>No estudies la historia. Vívela.</h1>
                     <p>Desayuna en la Antigua Roma, aprende con Einstein o descubre civilizaciones que ya no existen.
                         Elige tu próxima aventura imposible.</p>
-                    <a href="explore-past.html" class="btn btn--primary">Explorar el pasado</a>
+                    <a href="explore-past.html" title="Ver el catálogo de experiencias del pasado" class="btn btn--primary">Explorar el pasado</a>
                     <div class="hero__stats">
                         <div class="hero__stat">
                             <span class="hero__number">+240</span>
@@ -68,6 +75,8 @@
                     </div>
                 </div>
                 <picture>
+                    <source srcset="media/hero-past-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                    <source srcset="media/hero-past-mobile.webp" media="(max-width: 768px)" type="image/webp">
                     <source srcset="media/hero-past.avif" type="image/avif">
                     <source srcset="media/hero-past.webp" type="image/webp">
                     <img src="media/hero-past.png" alt="Viaje al pasado">
@@ -82,18 +91,22 @@
             <div class="experience__block block">
                 <h2>Experiencias destacadas</h2>
                 <div class="experience__cards">
-                    <a href="roma.html" class="card-experience">
+                    <a href="roma.html" title="Ver la experiencia: Desayuna en la Antigua Roma" class="card-experience">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
+                                    <source srcset="media/card-desayuno-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/card-desayuno-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/card-desayuno.avif" type="image/avif">
                                     <source srcset="media/card-desayuno.webp" type="image/webp">
-                                    <img src="media/card-desayuno.png" alt="Desayuno en Roma">
+                                    <img src="media/card-desayuno.png" alt="Desayuno en Roma" loading="lazy">
                                 </picture>
                                 <picture>
+                                    <source srcset="media/foro-romano-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/foro-romano-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/foro-romano.avif" type="image/avif">
                                     <source srcset="media/foro-romano.webp" type="image/webp">
-                                    <img src="media/foro-romano.png" alt="Foro Romano al amanecer">
+                                    <img src="media/foro-romano.png" alt="Foro Romano al amanecer" loading="lazy">
                                 </picture>
                             </div>
                         </div>
@@ -103,18 +116,22 @@
                         <p>120 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="einstein.html" class="card-experience">
+                    <a href="einstein.html" title="Ver la experiencia: Asiste a una clase con Albert Einstein" class="card-experience">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
+                                    <source srcset="media/einstein-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/einstein-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/einstein.avif" type="image/avif">
                                     <source srcset="media/einstein.webp" type="image/webp">
-                                    <img src="media/einstein.png" alt="Clase con Einstein">
+                                    <img src="media/einstein.png" alt="Clase con Einstein" loading="lazy">
                                 </picture>
                                 <picture>
+                                    <source srcset="media/einstein-aula-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/einstein-aula-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/einstein-aula.avif" type="image/avif">
                                     <source srcset="media/einstein-aula.webp" type="image/webp">
-                                    <img src="media/einstein-aula.png" alt="Aula universitaria de Berlín en 1921">
+                                    <img src="media/einstein-aula.png" alt="Aula universitaria de Berlín en 1921" loading="lazy">
                                 </picture>
                             </div>
                         </div>
@@ -124,18 +141,22 @@
                         <p>250 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="versalles.html" class="card-experience">
+                    <a href="versalles.html" title="Ver la experiencia: Una noche en la corte de Versalles" class="card-experience">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
+                                    <source srcset="media/versalles-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/versalles-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/versalles.avif" type="image/avif">
                                     <source srcset="media/versalles.webp" type="image/webp">
-                                    <img src="media/versalles.png" alt="Una noche en Versalles">
+                                    <img src="media/versalles.png" alt="Una noche en Versalles" loading="lazy">
                                 </picture>
                                 <picture>
+                                    <source srcset="media/versalles-galeria-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/versalles-galeria-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/versalles-galeria.avif" type="image/avif">
                                     <source srcset="media/versalles-galeria.webp" type="image/webp">
-                                    <img src="media/versalles-galeria.png" alt="Galería de los Espejos de Versalles">
+                                    <img src="media/versalles-galeria.png" alt="Galería de los Espejos de Versalles" loading="lazy">
                                 </picture>
                             </div>
                         </div>
@@ -209,7 +230,7 @@
             <div class="cta__block block">
                 <h2>¿Listo para vivir lo imposible?</h2>
                 <p>El pasado sigue esperando. Tú decides cuándo entrar.</p>
-                <a href="explore-past.html" class="btn btn--primary">Explorar el pasado</a>
+                <a href="explore-past.html" title="Ver el catálogo de experiencias del pasado" class="btn btn--primary">Explorar el pasado</a>
             </div>
         </section>
 
@@ -221,31 +242,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="#experiencias">Experiencias</a></li>
-                    <li><a href="#como-funciona">Cómo funciona</a></li>
-                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="#experiencias" title="Ir a las experiencias destacadas">Experiencias</a></li>
+                    <li><a href="#como-funciona" title="Ver cómo funcionan los viajes en el tiempo">Cómo funciona</a></li>
+                    <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>

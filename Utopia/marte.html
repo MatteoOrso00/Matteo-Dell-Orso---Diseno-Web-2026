@@ -20,6 +20,10 @@
     <meta name="twitter:description" content="Disfruta de una noche inolvidable en Marte en el año 2140.">
     <meta name="twitter:image"
         content="https://utopia-cei.vercel.app/media/domo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" type="image/svg+xml" href="media/utopia-favicon.svg">
@@ -32,17 +36,20 @@
 <body class="page-future">
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="future.html">Inicio</a></li>
-                <li><a href="explore-future.html">Experiencias</a></li>
-                <li><a href="future.html#como-funciona">Cómo funciona</a></li>
-                <li><a href="#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="future.html" title="Ir a la página principal del futuro">Inicio</a></li>
+                <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Experiencias</a></li>
+                <li><a href="future.html#como-funciona" title="Ver cómo funcionan los viajes al futuro">Cómo funciona</a></li>
+                <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html">PASADO</a>
-                <a href="future.html" aria-current="true">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro" aria-current="true">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
 
@@ -52,7 +59,7 @@
     <main>
         <section class="hero-detail">
             <div class="hero-detail__block block">
-                <a class="link-return" href="explore-future.html"><i class="ri-arrow-left-line"></i>Volver al
+                <a class="link-return" href="explore-future.html" title="Ver el catálogo de experiencias del futuro"><i class="ri-arrow-left-line"></i>Volver al
                     catálogo</a>
                 <h1>Una noche en Marte</h1>
                 <div class="hero-detail__info">
@@ -84,9 +91,11 @@
                 <h2>Galería de la experiencia</h2>
                 <div class="gallery__main">
                     <picture>
+                        <source srcset="media/domo-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                        <source srcset="media/domo-mobile.webp" media="(max-width: 768px)" type="image/webp">
                         <source srcset="media/domo.avif" type="image/avif">
                         <source srcset="media/domo.webp" type="image/webp">
-                        <img src="media/domo.png" alt="Domo Olympus · Sector 07">
+                        <img src="media/domo.png" alt="Domo Olympus · Sector 07" loading="lazy">
                     </picture>
                     <span>Domo Olympus · Sector 07</span>
                 </div>
@@ -94,36 +103,44 @@
                 <div class="gallery__grid">
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/suite-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/suite-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/suite.avif" type="image/avif">
                             <source srcset="media/suite.webp" type="image/webp">
-                            <img src="media/suite.png" alt="Suite panorámica">
+                            <img src="media/suite.png" alt="Suite panorámica" loading="lazy">
                         </picture>
                         <span>Suite panorámica</span>
                     </div>
 
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/marciano-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/marciano-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/marciano.avif" type="image/avif">
                             <source srcset="media/marciano.webp" type="image/webp">
-                            <img src="media/marciano.png" alt="Horizonte marciano">
+                            <img src="media/marciano.png" alt="Horizonte marciano" loading="lazy">
                         </picture>
                         <span>Horizonte marciano</span>
                     </div>
 
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/restaurante-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/restaurante-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/restaurante.avif" type="image/avif">
                             <source srcset="media/restaurante.webp" type="image/webp">
-                            <img src="media/restaurante.png" alt="Restaurante orbital">
+                            <img src="media/restaurante.png" alt="Restaurante orbital" loading="lazy">
                         </picture>
                         <span>Restaurante orbital</span>
                     </div>
 
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/observatorio-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/observatorio-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/observatorio.avif" type="image/avif">
                             <source srcset="media/observatorio.webp" type="image/webp">
-                            <img src="media/observatorio.png" alt="Observatorio Fobos">
+                            <img src="media/observatorio.png" alt="Observatorio Fobos" loading="lazy">
                         </picture>
                         <span>Observatorio Fobos</span>
                     </div>
@@ -256,7 +273,7 @@
 
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
 
-                    <form class="reservation-form" action="ticket-marte.html" data-price="300">
+                    <form class="reservation-form" action="ticket-marte.html" method="get" data-price="300">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -287,7 +304,7 @@
                                 <span>Total</span>
                                 <p class="reservation-summary__total">600 créditos</p>
                             </div>
-                            <button type="submit" class="btn btn--primary">
+                            <button type="submit" class="btn btn--primary" title="Confirmar la reserva de la experiencia">
                                 Confirmar reserva
                             </button>
                         </div>
@@ -302,14 +319,16 @@
         <section class="similar">
             <div class="similar__block block">
                 <h2>Experiencias similares</h2>
-                <a class="link-return" href="explore-future.html"><i class="ri-arrow-left-line"></i>Ver todo el
+                <a class="link-return" href="explore-future.html" title="Ver el catálogo de experiencias del futuro"><i class="ri-arrow-left-line"></i>Ver todo el
                     catálogo</a>
                 <div class="similar__experiences">
-                    <a href="tokio.html" class="card-experience">
+                    <a href="tokio.html" title="Ver la experiencia: Visita Neo-Tokio en el año 3000" class="card-experience">
                         <picture>
+                            <source srcset="media/neo-tokio-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/neo-tokio-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/neo-tokio.avif" type="image/avif">
                             <source srcset="media/neo-tokio.webp" type="image/webp">
-                            <img src="media/neo-tokio.png" alt="Visita Neo-Tokio en el año 3000">
+                            <img src="media/neo-tokio.png" alt="Visita Neo-Tokio en el año 3000" loading="lazy">
                         </picture>
                         <span>Neo-Tokio · 3000</span>
                         <h3>Visita Neo-Tokio en el año 3000</h3>
@@ -317,11 +336,13 @@
                         <p>220 créditos</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="kepler.html" class="card-experience">
+                    <a href="kepler.html" title="Ver la experiencia: Safari geológico en Kepler-9" class="card-experience">
                         <picture>
+                            <source srcset="media/kepler-safari-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/kepler-safari-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/kepler-safari.avif" type="image/avif">
                             <source srcset="media/kepler-safari.webp" type="image/webp">
-                            <img src="media/kepler-safari.png" alt="Safari geológico en Kepler-9">
+                            <img src="media/kepler-safari.png" alt="Safari geológico en Kepler-9" loading="lazy">
                         </picture>
                         <span>Kepler-9 · 3260</span>
                         <h3>Safari geológico en Kepler-9</h3>
@@ -338,31 +359,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="explore-future.html">Experiencias</a></li>
-                    <li><a href="future.html#como-funciona">Cómo funciona</a></li>
-                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Experiencias</a></li>
+                    <li><a href="future.html#como-funciona" title="Ver cómo funcionan los viajes al futuro">Cómo funciona</a></li>
+                    <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>

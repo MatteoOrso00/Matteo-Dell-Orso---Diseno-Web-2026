@@ -21,6 +21,10 @@
     <meta name="twitter:description" content="El mañana no se espera. Se visita.">
     <meta name="twitter:image"
         content="https://utopia-cei.vercel.app/media/hero-future.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
@@ -31,17 +35,20 @@
 <body class="page-future">
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="#info">Inicio</a></li>
-                <li><a href="#experiencias">Experiencias</a></li>
-                <li><a href="#como-funciona">Cómo funciona</a></li>
-                <li><a href="#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="#info" title="Volver al inicio de la página">Inicio</a></li>
+                <li><a href="#experiencias" title="Ir a las experiencias destacadas">Experiencias</a></li>
+                <li><a href="#como-funciona" title="Ver cómo funcionan los viajes en el tiempo">Cómo funciona</a></li>
+                <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html">PASADO</a>
-                <a href="future.html" aria-current="page">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro" aria-current="page">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
 
@@ -53,7 +60,7 @@
                     <h1>El mañana no se espera. Se visita.</h1>
                     <p>Duerme bajo las estrellas de Marte, flota sobre Neo-Tokio o explora una biosfera alienígena. El
                         futuro ya está abierto.</p>
-                    <a href="explore-future.html" class="btn btn--primary">Explorar el futuro</a>
+                    <a href="explore-future.html" title="Ver el catálogo de experiencias del futuro" class="btn btn--primary">Explorar el futuro</a>
                     <div class="hero__stats">
                         <div class="hero__stat">
                             <span class="hero__number">+180</span>
@@ -66,6 +73,8 @@
                     </div>
                 </div>
                 <picture>
+                    <source srcset="media/neo-tokio-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                    <source srcset="media/neo-tokio-mobile.webp" media="(max-width: 768px)" type="image/webp">
                     <source srcset="media/neo-tokio.avif" type="image/avif">
                     <source srcset="media/neo-tokio.webp" type="image/webp">
                     <img src="media/neo-tokio.png" alt="Ciudad futurista de Neo-Tokio">
@@ -80,18 +89,22 @@
             <div class="experience__block block">
                 <h2>Experiencias destacadas</h2>
                 <div class="experience__cards">
-                    <a href="marte.html" class="card-experience">
+                    <a href="marte.html" title="Ver la experiencia: Una noche en Marte" class="card-experience">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
+                                    <source srcset="media/marte-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/marte-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/marte.avif" type="image/avif">
                                     <source srcset="media/marte.webp" type="image/webp">
-                                    <img src="media/marte.png" alt="Una noche en Marte">
+                                    <img src="media/marte.png" alt="Una noche en Marte" loading="lazy">
                                 </picture>
                                 <picture>
+                                    <source srcset="media/domo-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/domo-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/domo.avif" type="image/avif">
                                     <source srcset="media/domo.webp" type="image/webp">
-                                    <img src="media/domo.png" alt="Domo Olympus · Sector 07">
+                                    <img src="media/domo.png" alt="Domo Olympus · Sector 07" loading="lazy">
                                 </picture>
                             </div>
                         </div>
@@ -102,18 +115,22 @@
                         <p>300 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="tokio.html" class="card-experience">
+                    <a href="tokio.html" title="Ver la experiencia: Visita Neo-Tokio en el año 3000" class="card-experience">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
+                                    <source srcset="media/neo-tokio-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/neo-tokio-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/neo-tokio.avif" type="image/avif">
                                     <source srcset="media/neo-tokio.webp" type="image/webp">
-                                    <img src="media/neo-tokio.png" alt="Ciudad de Neo-Tokio">
+                                    <img src="media/neo-tokio.png" alt="Ciudad de Neo-Tokio" loading="lazy">
                                 </picture>
                                 <picture>
+                                    <source srcset="media/tokio-ciudad-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/tokio-ciudad-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/tokio-ciudad.avif" type="image/avif">
                                     <source srcset="media/tokio-ciudad.webp" type="image/webp">
-                                    <img src="media/tokio-ciudad.png" alt="Vista panorámica de Neo-Tokio">
+                                    <img src="media/tokio-ciudad.png" alt="Vista panorámica de Neo-Tokio" loading="lazy">
                                 </picture>
                             </div>
                         </div>
@@ -123,18 +140,22 @@
                         <p>220 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="kepler.html" class="card-experience">
+                    <a href="kepler.html" title="Ver la experiencia: Safari geológico en Kepler-9" class="card-experience">
                         <div class="card-experience__slider">
                             <div class="card-experience__track">
                                 <picture>
+                                    <source srcset="media/kepler-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/kepler-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/kepler.avif" type="image/avif">
                                     <source srcset="media/kepler.webp" type="image/webp">
-                                    <img src="media/kepler.png" alt="Paisaje del planeta Kepler">
+                                    <img src="media/kepler.png" alt="Paisaje del planeta Kepler" loading="lazy">
                                 </picture>
                                 <picture>
+                                    <source srcset="media/kepler-planeta-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/kepler-planeta-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/kepler-planeta.avif" type="image/avif">
                                     <source srcset="media/kepler-planeta.webp" type="image/webp">
-                                    <img src="media/kepler-planeta.png" alt="Paisaje extraterrestre de Kepler-9">
+                                    <img src="media/kepler-planeta.png" alt="Paisaje extraterrestre de Kepler-9" loading="lazy">
                                 </picture>
                             </div>
                         </div>
@@ -209,7 +230,7 @@
             <div class="cta__block block">
                 <h2>¿Listo para vivir lo imposible?</h2>
                 <p>El futuro ya está aquí. Tú decides cuándo entrar.</p>
-                <a href="explore-future.html" class="btn btn--primary">
+                <a href="explore-future.html" title="Ver el catálogo de experiencias del futuro" class="btn btn--primary">
                     Explorar el futuro
                 </a>
             </div>
@@ -222,31 +243,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="#experiencias">Experiencias</a></li>
-                    <li><a href="#como-funciona">Cómo funciona</a></li>
-                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="#experiencias" title="Ir a las experiencias destacadas">Experiencias</a></li>
+                    <li><a href="#como-funciona" title="Ver cómo funcionan los viajes en el tiempo">Cómo funciona</a></li>
+                    <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>

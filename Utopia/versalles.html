@@ -22,6 +22,10 @@
         content="Descubre la elegancia y el esplendor de la corte francesa del siglo XVIII.">
     <meta name="twitter:image"
         content="https://utopia-cei.vercel.app/media/versalles.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
@@ -32,24 +36,27 @@
     <!-- Header -->
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="past.html">Inicio</a></li>
-                <li><a href="explore-past.html">Experiencias</a></li>
-                <li><a href="past.html#como-funciona">Cómo funciona</a></li>
-                <li><a href="#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="past.html" title="Ir a la página principal del pasado">Inicio</a></li>
+                <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Experiencias</a></li>
+                <li><a href="past.html#como-funciona" title="Ver cómo funcionan los viajes al pasado">Cómo funciona</a></li>
+                <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html" aria-current="true">PASADO</a>
-                <a href="future.html">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado" aria-current="true">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
     <main>
         <!-- Hero -->
         <section class="hero-detail">
             <div class="hero-detail__block block">
-                <a class="link-return" href="explore-past.html"><i class="ri-arrow-left-line"></i>Volver al catálogo</a>
+                <a class="link-return" href="explore-past.html" title="Ver el catálogo de experiencias del pasado"><i class="ri-arrow-left-line"></i>Volver al catálogo</a>
                 <h1>Una noche en la corte de Versalles</h1>
                 <div class="hero-detail__info">
                     <div class="hero-detail__item">
@@ -77,46 +84,56 @@
                 <h2>Galería de la experiencia</h2>
                 <div class="gallery__main">
                     <picture>
+                        <source srcset="media/versalles-galeria-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                        <source srcset="media/versalles-galeria-mobile.webp" media="(max-width: 768px)" type="image/webp">
                         <source srcset="media/versalles-galeria.avif" type="image/avif">
                         <source srcset="media/versalles-galeria.webp" type="image/webp">
                         <img src="media/versalles-galeria.png"
-                            alt="Recepción aristocrática en la Galería de los Espejos de Versalles">
+                            alt="Recepción aristocrática en la Galería de los Espejos de Versalles" loading="lazy">
                     </picture>
                     <span>Galería de los Espejos · Versalles, 1778</span>
                 </div>
                 <div class="gallery__grid">
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/versalles-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/versalles-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/versalles.avif" type="image/avif">
                             <source srcset="media/versalles.webp" type="image/webp">
-                            <img src="media/versalles.png" alt="Una noche en la corte francesa de Versalles">
+                            <img src="media/versalles.png" alt="Una noche en la corte francesa de Versalles" loading="lazy">
                         </picture>
                         <span>El esplendor de la corte</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/versalles-banquete-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/versalles-banquete-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/versalles-banquete.avif" type="image/avif">
                             <source srcset="media/versalles-banquete.webp" type="image/webp">
                             <img src="media/versalles-banquete.png"
-                                alt="Mesa aristocrática preparada para un banquete del siglo XVIII">
+                                alt="Mesa aristocrática preparada para un banquete del siglo XVIII" loading="lazy">
                         </picture>
                         <span>El banquete aristocrático</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/versalles-baile-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/versalles-baile-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/versalles-baile.avif" type="image/avif">
                             <source srcset="media/versalles-baile.webp" type="image/webp">
                             <img src="media/versalles-baile.png"
-                                alt="Aristócratas franceses participando en un baile de época">
+                                alt="Aristócratas franceses participando en un baile de época" loading="lazy">
                         </picture>
                         <span>Una noche de baile</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/versalles-jardines-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/versalles-jardines-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/versalles-jardines.avif" type="image/avif">
                             <source srcset="media/versalles-jardines.webp" type="image/webp">
                             <img src="media/versalles-jardines.png"
-                                alt="Jardines reales del Palacio de Versalles al atardecer">
+                                alt="Jardines reales del Palacio de Versalles al atardecer" loading="lazy">
                         </picture>
                         <span>Los jardines reales</span>
                     </div>
@@ -234,7 +251,7 @@
                     <p class="detail__reservation-price">Desde 190 créditos por persona</p>
                     <p><i class="ri-star-fill"></i> 4,9 · 118 reseñas</p>
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
-                    <form class="reservation-form" action="ticket-versalles.html" data-price="190">
+                    <form class="reservation-form" action="ticket-versalles.html" method="get" data-price="190">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -265,7 +282,7 @@
                                 <span>Total</span>
                                 <p class="reservation-summary__total">380 créditos</p>
                             </div>
-                            <button type="submit" class="btn btn--primary">
+                            <button type="submit" class="btn btn--primary" title="Confirmar la reserva de la experiencia">
                                 Confirmar reserva
                             </button>
                         </div>
@@ -277,14 +294,16 @@
         <section class="similar">
             <div class="similar__block block">
                 <h2>Experiencias similares</h2>
-                <a class="link-return" href="explore-past.html"><i class="ri-arrow-left-line"></i>Ver todo el
+                <a class="link-return" href="explore-past.html" title="Ver el catálogo de experiencias del pasado"><i class="ri-arrow-left-line"></i>Ver todo el
                     catálogo</a>
                 <div class="similar__experiences">
-                    <a href="mozart.html" class="card-experience">
+                    <a href="mozart.html" title="Ver la experiencia: Concierto privado con Mozart" class="card-experience">
                         <picture>
+                            <source srcset="media/mozart-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/mozart-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/mozart.avif" type="image/avif">
                             <source srcset="media/mozart.webp" type="image/webp">
-                            <img src="media/mozart.png" alt="Concierto privado con Mozart">
+                            <img src="media/mozart.png" alt="Concierto privado con Mozart" loading="lazy">
                         </picture>
                         <span>Viena · 1785</span>
                         <h3>Concierto privado con Mozart</h3>
@@ -292,11 +311,13 @@
                         <p>210 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="roma.html" class="card-experience">
+                    <a href="roma.html" title="Ver la experiencia: Desayuna en la Antigua Roma" class="card-experience">
                         <picture>
+                            <source srcset="media/card-desayuno-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/card-desayuno-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/card-desayuno.avif" type="image/avif">
                             <source srcset="media/card-desayuno.webp" type="image/webp">
-                            <img src="media/card-desayuno.png" alt="Desayuno en la Antigua Roma">
+                            <img src="media/card-desayuno.png" alt="Desayuno en la Antigua Roma" loading="lazy">
                         </picture>
                         <span>Roma · 80 d. C.</span>
                         <h3>Desayuna en la Antigua Roma</h3>
@@ -312,31 +333,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="explore-past.html">Experiencias</a></li>
-                    <li><a href="past.html#como-funciona">Cómo funciona</a></li>
-                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Experiencias</a></li>
+                    <li><a href="past.html#como-funciona" title="Ver cómo funcionan los viajes al pasado">Cómo funciona</a></li>
+                    <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>

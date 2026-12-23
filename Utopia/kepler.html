@@ -22,6 +22,10 @@
         content="Descubre un mundo desconocido en una expedición científica más allá del sistema solar.">
     <meta name="twitter:image"
         content="https://utopia-cei.vercel.app/media/kepler-safari.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
@@ -32,24 +36,27 @@
     <!-- Header -->
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="future.html">Inicio</a></li>
-                <li><a href="explore-future.html">Experiencias</a></li>
-                <li><a href="future.html#como-funciona">Cómo funciona</a></li>
-                <li><a href="#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="future.html" title="Ir a la página principal del futuro">Inicio</a></li>
+                <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Experiencias</a></li>
+                <li><a href="future.html#como-funciona" title="Ver cómo funcionan los viajes al futuro">Cómo funciona</a></li>
+                <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html">PASADO</a>
-                <a href="future.html" aria-current="true">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro" aria-current="true">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
     <main>
         <!-- Hero -->
         <section class="hero-detail">
             <div class="hero-detail__block block">
-                <a class="link-return" href="explore-future.html"><i class="ri-arrow-left-line"></i>Volver al
+                <a class="link-return" href="explore-future.html" title="Ver el catálogo de experiencias del futuro"><i class="ri-arrow-left-line"></i>Volver al
                     catálogo</a>
                 <h1>Safari geológico en Kepler-9</h1>
                 <div class="hero-detail__info">
@@ -78,47 +85,57 @@
                 <h2>Galería de la experiencia</h2>
                 <div class="gallery__main">
                     <picture>
+                        <source srcset="media/kepler-planeta-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                        <source srcset="media/kepler-planeta-mobile.webp" media="(max-width: 768px)" type="image/webp">
                         <source srcset="media/kepler-planeta.avif" type="image/avif">
                         <source srcset="media/kepler-planeta.webp" type="image/webp">
                         <img src="media/kepler-planeta.png"
-                            alt="Paisaje extraterrestre con montañas y vegetación bioluminiscente en Kepler-9">
+                            alt="Paisaje extraterrestre con montañas y vegetación bioluminiscente en Kepler-9" loading="lazy">
                     </picture>
                     <span>Un mundo por descubrir · Kepler-9, 3260</span>
                 </div>
                 <div class="gallery__grid">
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/kepler-safari-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/kepler-safari-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/kepler-safari.avif" type="image/avif">
                             <source srcset="media/kepler-safari.webp" type="image/webp">
                             <img src="media/kepler-safari.png"
-                                alt="Paisaje alienígena durante un safari geológico en Kepler-9">
+                                alt="Paisaje alienígena durante un safari geológico en Kepler-9" loading="lazy">
                         </picture>
                         <span>Territorios inexplorados</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/kepler-expedicion-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/kepler-expedicion-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/kepler-expedicion.avif" type="image/avif">
                             <source srcset="media/kepler-expedicion.webp" type="image/webp">
                             <img src="media/kepler-expedicion.png"
-                                alt="Equipo de exploradores con trajes espaciales recorriendo la superficie del planeta">
+                                alt="Equipo de exploradores con trajes espaciales recorriendo la superficie del planeta" loading="lazy">
                         </picture>
                         <span>La expedición científica</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/kepler-cueva-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/kepler-cueva-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/kepler-cueva.avif" type="image/avif">
                             <source srcset="media/kepler-cueva.webp" type="image/webp">
                             <img src="media/kepler-cueva.png"
-                                alt="Cueva extraterrestre con cristales luminosos y formaciones minerales">
+                                alt="Cueva extraterrestre con cristales luminosos y formaciones minerales" loading="lazy">
                         </picture>
                         <span>Las cuevas de cristal</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/kepler-base-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/kepler-base-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/kepler-base.avif" type="image/avif">
                             <source srcset="media/kepler-base.webp" type="image/webp">
                             <img src="media/kepler-base.png"
-                                alt="Base científica futurista instalada en la superficie de Kepler-9">
+                                alt="Base científica futurista instalada en la superficie de Kepler-9" loading="lazy">
                         </picture>
                         <span>La estación de exploración</span>
                     </div>
@@ -239,7 +256,7 @@
                     <p class="detail__reservation-price">Desde 350 créditos por persona</p>
                     <p><i class="ri-star-fill"></i> 4,9 · 94 reseñas</p>
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
-                    <form class="reservation-form" action="ticket-kepler.html" data-price="350">
+                    <form class="reservation-form" action="ticket-kepler.html" method="get" data-price="350">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -270,7 +287,7 @@
                                 <span>Total</span>
                                 <p class="reservation-summary__total">700 créditos</p>
                             </div>
-                            <button type="submit" class="btn btn--primary">
+                            <button type="submit" class="btn btn--primary" title="Confirmar la reserva de la experiencia">
                                 Confirmar reserva
                             </button>
                         </div>
@@ -282,14 +299,16 @@
         <section class="similar">
             <div class="similar__block block">
                 <h2>Experiencias similares</h2>
-                <a class="link-return" href="explore-future.html"><i class="ri-arrow-left-line"></i>Ver todo el
+                <a class="link-return" href="explore-future.html" title="Ver el catálogo de experiencias del futuro"><i class="ri-arrow-left-line"></i>Ver todo el
                     catálogo</a>
                 <div class="similar__experiences">
-                    <a href="marte.html" class="card-experience">
+                    <a href="marte.html" title="Ver la experiencia: Una noche en Marte" class="card-experience">
                         <picture>
+                            <source srcset="media/marte-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/marte-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/marte.avif" type="image/avif">
                             <source srcset="media/marte.webp" type="image/webp">
-                            <img src="media/marte.png" alt="Una noche bajo las estrellas de Marte">
+                            <img src="media/marte.png" alt="Una noche bajo las estrellas de Marte" loading="lazy">
                         </picture>
                         <span>Marte · 2140</span>
                         <h3>Una noche en Marte</h3>
@@ -297,11 +316,13 @@
                         <p>300 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="titan.html" class="card-experience">
+                    <a href="titan.html" title="Ver la experiencia: Cena con gravedad cero en Titán" class="card-experience">
                         <picture>
+                            <source srcset="media/titan-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/titan-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/titan.avif" type="image/avif">
                             <source srcset="media/titan.webp" type="image/webp">
-                            <img src="media/titan.png" alt="Cena con gravedad cero en Titán">
+                            <img src="media/titan.png" alt="Cena con gravedad cero en Titán" loading="lazy">
                         </picture>
                         <span>Titán · 2450</span>
                         <h3>Cena con gravedad cero en Titán</h3>
@@ -317,31 +338,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="explore-future.html">Experiencias</a></li>
-                    <li><a href="future.html#como-funciona">Cómo funciona</a></li>
-                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Experiencias</a></li>
+                    <li><a href="future.html#como-funciona" title="Ver cómo funcionan los viajes al futuro">Cómo funciona</a></li>
+                    <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>

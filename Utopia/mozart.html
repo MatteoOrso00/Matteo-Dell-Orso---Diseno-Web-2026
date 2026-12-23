@@ -20,6 +20,10 @@
     <meta name="twitter:description" content="Descubre la música de Mozart en el corazón de la Viena clásica.">
     <meta name="twitter:image"
         content="https://utopia-cei.vercel.app/media/mozart.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
@@ -30,24 +34,27 @@
     <!-- Header -->
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="past.html">Inicio</a></li>
-                <li><a href="explore-past.html">Experiencias</a></li>
-                <li><a href="past.html#como-funciona">Cómo funciona</a></li>
-                <li><a href="#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="past.html" title="Ir a la página principal del pasado">Inicio</a></li>
+                <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Experiencias</a></li>
+                <li><a href="past.html#como-funciona" title="Ver cómo funcionan los viajes al pasado">Cómo funciona</a></li>
+                <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html" aria-current="true">PASADO</a>
-                <a href="future.html">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado" aria-current="true">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
     <main>
         <!-- Hero -->
         <section class="hero-detail">
             <div class="hero-detail__block block">
-                <a class="link-return" href="explore-past.html"><i class="ri-arrow-left-line"></i>Volver al catálogo</a>
+                <a class="link-return" href="explore-past.html" title="Ver el catálogo de experiencias del pasado"><i class="ri-arrow-left-line"></i>Volver al catálogo</a>
                 <h1>Concierto privado con Mozart</h1>
                 <div class="hero-detail__info">
                     <div class="hero-detail__item">
@@ -75,44 +82,54 @@
                 <h2>Galería de la experiencia</h2>
                 <div class="gallery__main">
                     <picture>
+                        <source srcset="media/mozart-salon-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                        <source srcset="media/mozart-salon-mobile.webp" media="(max-width: 768px)" type="image/webp">
                         <source srcset="media/mozart-salon.avif" type="image/avif">
                         <source srcset="media/mozart-salon.webp" type="image/webp">
-                        <img src="media/mozart-salon.png" alt="Salón musical vienés del siglo XVIII">
+                        <img src="media/mozart-salon.png" alt="Salón musical vienés del siglo XVIII" loading="lazy">
                     </picture>
                     <span>Salón musical · Viena, 1785</span>
                 </div>
                 <div class="gallery__grid">
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/mozart-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/mozart-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/mozart.avif" type="image/avif">
                             <source srcset="media/mozart.webp" type="image/webp">
-                            <img src="media/mozart.png" alt="Wolfgang Amadeus Mozart durante una velada musical">
+                            <img src="media/mozart.png" alt="Wolfgang Amadeus Mozart durante una velada musical" loading="lazy">
                         </picture>
                         <span>El maestro en acción</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/mozart-partituras-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/mozart-partituras-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/mozart-partituras.avif" type="image/avif">
                             <source srcset="media/mozart-partituras.webp" type="image/webp">
                             <img src="media/mozart-partituras.png"
-                                alt="Partituras musicales manuscritas del siglo XVIII">
+                                alt="Partituras musicales manuscritas del siglo XVIII" loading="lazy">
                         </picture>
                         <span>Los secretos de la composición</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/mozart-orquesta-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/mozart-orquesta-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/mozart-orquesta.avif" type="image/avif">
                             <source srcset="media/mozart-orquesta.webp" type="image/webp">
                             <img src="media/mozart-orquesta.png"
-                                alt="Conjunto de músicos interpretando música de cámara">
+                                alt="Conjunto de músicos interpretando música de cámara" loading="lazy">
                         </picture>
                         <span>Música de cámara</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/viena-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/viena-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/viena.avif" type="image/avif">
                             <source srcset="media/viena.webp" type="image/webp">
-                            <img src="media/viena.png" alt="Calles y palacios de Viena durante el siglo XVIII">
+                            <img src="media/viena.png" alt="Calles y palacios de Viena durante el siglo XVIII" loading="lazy">
                         </picture>
                         <span>La elegancia de Viena</span>
                     </div>
@@ -230,7 +247,7 @@
                     <p class="detail__reservation-price">Desde 210 créditos por persona</p>
                     <p><i class="ri-star-fill"></i> 4,9 · 128 reseñas</p>
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
-                    <form class="reservation-form" action="ticket-mozart.html" data-price="210">
+                    <form class="reservation-form" action="ticket-mozart.html" method="get" data-price="210">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -261,7 +278,7 @@
                                 <span>Total</span>
                                 <p class="reservation-summary__total">420 créditos</p>
                             </div>
-                            <button type="submit" class="btn btn--primary">
+                            <button type="submit" class="btn btn--primary" title="Confirmar la reserva de la experiencia">
                                 Confirmar reserva
                             </button>
                         </div>
@@ -273,14 +290,16 @@
         <section class="similar">
             <div class="similar__block block">
                 <h2>Experiencias similares</h2>
-                <a class="link-return" href="explore-past.html"><i class="ri-arrow-left-line"></i>Ver todo el
+                <a class="link-return" href="explore-past.html" title="Ver el catálogo de experiencias del pasado"><i class="ri-arrow-left-line"></i>Ver todo el
                     catálogo</a>
                 <div class="similar__experiences">
-                    <a href="leonardo-da-vinci.html" class="card-experience">
+                    <a href="leonardo-da-vinci.html" title="Ver la experiencia: Tarde de pintura con Da Vinci" class="card-experience">
                         <picture>
+                            <source srcset="media/leonardo-da-vinci-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/leonardo-da-vinci-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/leonardo-da-vinci.avif" type="image/avif">
                             <source srcset="media/leonardo-da-vinci.webp" type="image/webp">
-                            <img src="media/leonardo-da-vinci.png" alt="Taller de pintura de Leonardo da Vinci">
+                            <img src="media/leonardo-da-vinci.png" alt="Taller de pintura de Leonardo da Vinci" loading="lazy">
                         </picture>
                         <span>Florencia · 1505</span>
                         <h3>Tarde de pintura con Da Vinci</h3>
@@ -288,11 +307,13 @@
                         <p>180 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="socrate.html" class="card-experience">
+                    <a href="socrate.html" title="Ver la experiencia: Diálogo filosófico con Sócrates" class="card-experience">
                         <picture>
+                            <source srcset="media/socrate-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/socrate-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/socrate.avif" type="image/avif">
                             <source srcset="media/socrate.webp" type="image/webp">
-                            <img src="media/socrate.png" alt="Diálogo filosófico con Sócrates">
+                            <img src="media/socrate.png" alt="Diálogo filosófico con Sócrates" loading="lazy">
                         </picture>
                         <span>Atenas · 420 a. C.</span>
                         <h3>Diálogo filosófico con Sócrates</h3>
@@ -308,31 +329,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="explore-past.html">Experiencias</a></li>
-                    <li><a href="past.html#como-funciona">Cómo funciona</a></li>
-                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Experiencias</a></li>
+                    <li><a href="past.html#como-funciona" title="Ver cómo funcionan los viajes al pasado">Cómo funciona</a></li>
+                    <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>

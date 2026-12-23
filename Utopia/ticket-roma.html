@@ -19,6 +19,10 @@
     <meta name="twitter:title" content="UTOPÍA | Reserva confirmada - Roma">
     <meta name="twitter:description" content="Tu aventura en la Antigua Roma comienza aquí.">
     <meta name="twitter:image" content="https://utopia-cei.vercel.app/media/desayuno-ticket.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <script defer src="js/index.js"></script>
@@ -31,17 +35,20 @@
 <body class="page-past">
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="past.html">Inicio</a></li>
-                <li><a href="explore-past.html">Experiencias</a></li>
-                <li><a href="past.html#como-funciona">Cómo funciona</a></li>
-                <li><a href="past.html#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="past.html" title="Ir a la página principal del pasado">Inicio</a></li>
+                <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Experiencias</a></li>
+                <li><a href="past.html#como-funciona" title="Ver cómo funcionan los viajes al pasado">Cómo funciona</a></li>
+                <li><a href="past.html#preguntas-frecuentes" title="Ir a las preguntas frecuentes del pasado">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html" aria-current="true">PASADO</a>
-                <a href="future.html">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado" aria-current="true">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
 
@@ -63,6 +70,8 @@
                 <div class="ticket__card">
                     <h2 class="ticket__title">Billete de acceso temporal</h2>
                     <picture>
+                        <source srcset="media/desayuno-ticket-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                        <source srcset="media/desayuno-ticket-mobile.webp" media="(max-width: 768px)" type="image/webp">
                         <source srcset="media/desayuno-ticket.avif" type="image/avif">
                         <source srcset="media/desayuno-ticket.webp" type="image/webp">
                         <img src="media/desayuno-ticket.png" alt="Desayuno imperial en la Antigua Roma">
@@ -128,13 +137,13 @@
 
                     <!-- PEC5: Implementación de la descarga y la opción de compartir el billete mediante JavaScript -->
                     <div class="ticket__actions">
-                        <button type="button" class="btn btn--secondary btn--small ticket__download">
+                        <button type="button" class="btn btn--secondary btn--small ticket__download" title="Descargar el billete o guardarlo en PDF">
                             Descargar
                         </button>
-                        <button type="button" class="btn btn--secondary btn--small ticket__share">
+                        <button type="button" class="btn btn--secondary btn--small ticket__share" title="Copiar el enlace del billete">
                             Compartir
                         </button>
-                        <a href="explore-past.html" class="btn btn--primary">Explorar más experiencias</a>
+                        <a href="explore-past.html" title="Ver el catálogo de experiencias del pasado" class="btn btn--primary">Explorar más experiencias</a>
                     </div>
                 </div>
             </div>
@@ -146,31 +155,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="explore-past.html">Experiencias</a></li>
-                    <li><a href="past.html#como-funciona">Cómo funciona</a></li>
-                    <li><a href="past.html#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Experiencias</a></li>
+                    <li><a href="past.html#como-funciona" title="Ver cómo funcionan los viajes al pasado">Cómo funciona</a></li>
+                    <li><a href="past.html#preguntas-frecuentes" title="Ir a las preguntas frecuentes del pasado">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>

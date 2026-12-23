@@ -20,6 +20,10 @@
     <meta name="twitter:description"
         content="Vive una experiencia gastronómica única en el corazón de la Roma Imperial.">
     <meta name="twitter:image" content="https://utopia-cei.vercel.app/media/foro-romano.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <script defer src="js/index.js"></script>
@@ -32,17 +36,20 @@
 <body class="page-past">
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="past.html">Inicio</a></li>
-                <li><a href="explore-past.html">Experiencias</a></li>
-                <li><a href="past.html#como-funciona">Cómo funciona</a></li>
-                <li><a href="#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="past.html" title="Ir a la página principal del pasado">Inicio</a></li>
+                <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Experiencias</a></li>
+                <li><a href="past.html#como-funciona" title="Ver cómo funcionan los viajes al pasado">Cómo funciona</a></li>
+                <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html" aria-current="true">PASADO</a>
-                <a href="future.html">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado" aria-current="true">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
 
@@ -52,7 +59,7 @@
     <main>
         <section class="hero-detail">
             <div class="hero-detail__block block">
-                <a class="link-return" href="explore-past.html"><i class="ri-arrow-left-line"></i>Volver al catálogo</a>
+                <a class="link-return" href="explore-past.html" title="Ver el catálogo de experiencias del pasado"><i class="ri-arrow-left-line"></i>Volver al catálogo</a>
                 <h1>Desayuna en la Antigua Roma</h1>
                 <div class="hero-detail__info">
                     <div class="hero-detail__item">
@@ -83,9 +90,11 @@
                 <h2>Galería de la experiencia</h2>
                 <div class="gallery__main">
                     <picture>
+                        <source srcset="media/foro-romano-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                        <source srcset="media/foro-romano-mobile.webp" media="(max-width: 768px)" type="image/webp">
                         <source srcset="media/foro-romano.avif" type="image/avif">
                         <source srcset="media/foro-romano.webp" type="image/webp">
-                        <img src="media/foro-romano.png" alt="Foro Romano · Amanecer">
+                        <img src="media/foro-romano.png" alt="Foro Romano · Amanecer" loading="lazy">
                     </picture>
                     <span>Foro Romano · Amanecer</span>
                 </div>
@@ -93,36 +102,44 @@
                 <div class="gallery__grid">
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/card-desayuno-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/card-desayuno-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/card-desayuno.avif" type="image/avif">
                             <source srcset="media/card-desayuno.webp" type="image/webp">
-                            <img src="media/card-desayuno.png" alt="Ientaculum en la domus">
+                            <img src="media/card-desayuno.png" alt="Ientaculum en la domus" loading="lazy">
                         </picture>
                         <span>Ientaculum en la domus</span>
                     </div>
 
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/patricio-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/patricio-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/patricio.avif" type="image/avif">
                             <source srcset="media/patricio.webp" type="image/webp">
-                            <img src="media/patricio.png" alt="Patricios y senadores">
+                            <img src="media/patricio.png" alt="Patricios y senadores" loading="lazy">
                         </picture>
                         <span>Patricios y senadores</span>
                     </div>
 
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/desayuno-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/desayuno-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/desayuno.avif" type="image/avif">
                             <source srcset="media/desayuno.webp" type="image/webp">
-                            <img src="media/desayuno.png" alt="Sabores del Imperio">
+                            <img src="media/desayuno.png" alt="Sabores del Imperio" loading="lazy">
                         </picture>
                         <span>Sabores del Imperio</span>
                     </div>
 
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/guia-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/guia-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/guia.avif" type="image/avif">
                             <source srcset="media/guia.webp" type="image/webp">
-                            <img src="media/guia.png" alt="Guía por el Foro">
+                            <img src="media/guia.png" alt="Guía por el Foro" loading="lazy">
                         </picture>
                         <span>Guía por el Foro</span>
                     </div>
@@ -244,7 +261,7 @@
                     <p class="detail__reservation-price">Desde 120 créditos por persona</p>
                     <p><i class="ri-star-fill"></i> 4,8 · 128 reseñas</p>
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
-                    <form class="reservation-form" action="ticket-roma.html" data-price="120">
+                    <form class="reservation-form" action="ticket-roma.html" method="get" data-price="120">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -275,7 +292,7 @@
                                 <span>Total</span>
                                 <p class="reservation-summary__total">240 créditos</p>
                             </div>
-                            <button type="submit" class="btn btn--primary">
+                            <button type="submit" class="btn btn--primary" title="Confirmar la reserva de la experiencia">
                                 Confirmar reserva
                             </button>
                         </div>
@@ -290,14 +307,16 @@
         <section class="similar">
             <div class="similar__block block">
                 <h2>Experiencias similares</h2>
-                <a class="link-return" href="explore-past.html"><i class="ri-arrow-left-line"></i>Ver todo el
+                <a class="link-return" href="explore-past.html" title="Ver el catálogo de experiencias del pasado"><i class="ri-arrow-left-line"></i>Ver todo el
                     catálogo</a>
                 <div class="similar__experiences">
-                    <a href="leonardo-da-vinci.html" class="card-experience">
+                    <a href="leonardo-da-vinci.html" title="Ver la experiencia: Tarde de pintura con Da Vinci" class="card-experience">
                         <picture>
+                            <source srcset="media/leonardo-da-vinci-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/leonardo-da-vinci-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/leonardo-da-vinci.avif" type="image/avif">
                             <source srcset="media/leonardo-da-vinci.webp" type="image/webp">
-                            <img src="media/leonardo-da-vinci.png" alt="Tarde de pintura con Da Vinci">
+                            <img src="media/leonardo-da-vinci.png" alt="Tarde de pintura con Da Vinci" loading="lazy">
                         </picture>
                         <span>Florencia · 1505</span>
                         <h3>Tarde de pintura con Da Vinci</h3>
@@ -305,11 +324,13 @@
                         <p>180 créditos</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="socrate.html" class="card-experience">
+                    <a href="socrate.html" title="Ver la experiencia: Diálogo filosófico con Sócrates" class="card-experience">
                         <picture>
+                            <source srcset="media/socrate-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/socrate-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/socrate.avif" type="image/avif">
                             <source srcset="media/socrate.webp" type="image/webp">
-                            <img src="media/socrate.png" alt="Diálogo filosófico con Sócrates">
+                            <img src="media/socrate.png" alt="Diálogo filosófico con Sócrates" loading="lazy">
                         </picture>
                         <span>Atenas · 420 a. C.</span>
                         <h3>Diálogo filosófico con Sócrates</h3>
@@ -326,31 +347,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="explore-past.html">Experiencias</a></li>
-                    <li><a href="past.html#como-funciona">Cómo funciona</a></li>
-                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Experiencias</a></li>
+                    <li><a href="past.html#como-funciona" title="Ver cómo funcionan los viajes al pasado">Cómo funciona</a></li>
+                    <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>

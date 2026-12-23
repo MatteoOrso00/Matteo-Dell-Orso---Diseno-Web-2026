@@ -19,6 +19,10 @@
     <meta name="twitter:description" content="Lo imposible también se reserva. Descubre el pasado y el futuro.">
     <meta name="twitter:image"
         content="https://utopia-cei.vercel.app/media/home.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
@@ -43,28 +47,34 @@
 
                     <div class="home__choice home__choice--past">
 
-                        <a href="past.html" class="home__area-link" aria-label="Explorar el pasado"></a>
+                        <a href="past.html" title="Ir a la página principal del pasado" class="home__area-link" aria-label="Explorar el pasado"></a>
                         <span>Origen · Memoria · Legado</span>
                         <h2 class="home__heading home__heading--past">PASADO</h2>
                         <div class="home__experiences">
-                            <a href="roma.html" class="home-card home-card--first ">
+                            <a href="roma.html" title="Ver la experiencia: Desayuna en la Antigua Roma" class="home-card home-card--first ">
                                 <picture>
+                                    <source srcset="media/foro-romano-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/foro-romano-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/foro-romano.avif" type="image/avif">
                                     <source srcset="media/foro-romano.webp" type="image/webp">
                                     <img src="media/foro-romano.png" alt="Foro de la Antigua Roma">
                                 </picture>
                                 <h3 class="home-card__title">Desayuna en la Antigua Roma</h3>
                             </a>
-                            <a href="leonardo-da-vinci.html" class="home-card home-card--second">
+                            <a href="leonardo-da-vinci.html" title="Ver la experiencia: Tarde de pintura con Da Vinci" class="home-card home-card--second">
                                 <picture>
+                                    <source srcset="media/leonardo-da-vinci-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/leonardo-da-vinci-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/leonardo-da-vinci.avif" type="image/avif">
                                     <source srcset="media/leonardo-da-vinci.webp" type="image/webp">
                                     <img src="media/leonardo-da-vinci.png" alt="Taller de pintura de Leonardo da Vinci">
                                 </picture>
                                 <h3 class="home-card__title">Tarde de pintura con Da Vinci</h3>
                             </a>
-                            <a href="socrate.html" class="home-card home-card--third">
+                            <a href="socrate.html" title="Ver la experiencia: Diálogo filosófico con Sócrates" class="home-card home-card--third">
                                 <picture>
+                                    <source srcset="media/socrate-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/socrate-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/socrate.avif" type="image/avif">
                                     <source srcset="media/socrate.webp" type="image/webp">
                                     <img src="media/socrate.png" alt="Diálogo filosófico con Sócrates">
@@ -72,35 +82,41 @@
                                 <h3 class="home-card__title">Diálogo filosófico con Sócrates</h3>
                             </a>
                         </div>
-                        <a href="past.html" class="home__link">
+                        <a href="past.html" title="Ir a la página principal del pasado" class="home__link">
                             <i class="ri-arrow-left-line" aria-hidden="true"></i>
                             Explorar el pasado
                         </a>
                     </div>
                     <div class="home__choice home__choice--future">
 
-                        <a href="future.html" class="home__area-link" aria-label="Explorar el futuro"></a>
+                        <a href="future.html" title="Ir a la página principal del futuro" class="home__area-link" aria-label="Explorar el futuro"></a>
                         <span>Horizonte · Innovación · Infinito</span>
                         <h2 class="home__heading home__heading--future">FUTURO</h2>
                         <div class="home__experiences">
-                            <a href="marte.html" class="home-card home-card--first">
+                            <a href="marte.html" title="Ver la experiencia: Una noche en Marte" class="home-card home-card--first">
                                 <picture>
+                                    <source srcset="media/marte-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/marte-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/marte.avif" type="image/avif">
                                     <source srcset="media/marte.webp" type="image/webp">
                                     <img src="media/marte.png" alt="Una noche en Marte">
                                 </picture>
                                 <h3 class="home-card__title">Una noche en Marte</h3>
                             </a>
-                            <a href="tokio.html" class="home-card home-card--second">
+                            <a href="tokio.html" title="Ver la experiencia: Visita Neo-Tokio en el año 3000" class="home-card home-card--second">
                                 <picture>
+                                    <source srcset="media/neo-tokio-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/neo-tokio-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/neo-tokio.avif" type="image/avif">
                                     <source srcset="media/neo-tokio.webp" type="image/webp">
                                     <img src="media/neo-tokio.png" alt="Visita Neo-Tokio en el año 3000">
                                 </picture>
                                 <h3 class="home-card__title">Visita Neo-Tokio en el año 3000</h3>
                             </a>
-                            <a href="kepler.html" class="home-card home-card--third">
+                            <a href="kepler.html" title="Ver la experiencia: Safari geológico en Kepler-9" class="home-card home-card--third">
                                 <picture>
+                                    <source srcset="media/kepler-safari-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                                    <source srcset="media/kepler-safari-mobile.webp" media="(max-width: 768px)" type="image/webp">
                                     <source srcset="media/kepler-safari.avif" type="image/avif">
                                     <source srcset="media/kepler-safari.webp" type="image/webp">
                                     <img src="media/kepler-safari.png" alt="Safari geológico en Kepler-9">
@@ -108,7 +124,7 @@
                                 <h3 class="home-card__title">Safari geológico en Kepler-9</h3>
                             </a>
                         </div>
-                        <a href="future.html" class="home__link">
+                        <a href="future.html" title="Ir a la página principal del futuro" class="home__link">
                             Explorar el futuro
                             <i class="ri-arrow-right-line" aria-hidden="true"></i>
                         </a>

@@ -22,6 +22,10 @@
         content="Descubre una nueva dimensión de la realidad donde la mente y la tecnología se encuentran.">
     <meta name="twitter:image"
         content="https://utopia-cei.vercel.app/media/nube.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
@@ -32,24 +36,27 @@
     <!-- Header -->
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="future.html">Inicio</a></li>
-                <li><a href="explore-future.html">Experiencias</a></li>
-                <li><a href="future.html#como-funciona">Cómo funciona</a></li>
-                <li><a href="#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="future.html" title="Ir a la página principal del futuro">Inicio</a></li>
+                <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Experiencias</a></li>
+                <li><a href="future.html#como-funciona" title="Ver cómo funcionan los viajes al futuro">Cómo funciona</a></li>
+                <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html">PASADO</a>
-                <a href="future.html" aria-current="true">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro" aria-current="true">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
     <main>
         <!-- Hero -->
         <section class="hero-detail">
             <div class="hero-detail__block block">
-                <a class="link-return" href="explore-future.html"><i class="ri-arrow-left-line"></i>Volver al
+                <a class="link-return" href="explore-future.html" title="Ver el catálogo de experiencias del futuro"><i class="ri-arrow-left-line"></i>Volver al
                     catálogo</a>
                 <h1>Inmersión en la Nube de Conciencia</h1>
                 <div class="hero-detail__info">
@@ -78,46 +85,56 @@
                 <h2>Galería de la experiencia</h2>
                 <div class="gallery__main">
                     <picture>
+                        <source srcset="media/nube-inmersion-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                        <source srcset="media/nube-inmersion-mobile.webp" media="(max-width: 768px)" type="image/webp">
                         <source srcset="media/nube-inmersion.avif" type="image/avif">
                         <source srcset="media/nube-inmersion.webp" type="image/webp">
                         <img src="media/nube-inmersion.png"
-                            alt="Figuras humanas rodeadas de redes neuronales luminosas en un universo digital">
+                            alt="Figuras humanas rodeadas de redes neuronales luminosas en un universo digital" loading="lazy">
                     </picture>
                     <span>La conciencia más allá de la realidad · Nube, 2800</span>
                 </div>
                 <div class="gallery__grid">
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/nube-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/nube-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/nube.avif" type="image/avif">
                             <source srcset="media/nube.webp" type="image/webp">
-                            <img src="media/nube.png" alt="Representación futurista de la Nube de Conciencia">
+                            <img src="media/nube.png" alt="Representación futurista de la Nube de Conciencia" loading="lazy">
                         </picture>
                         <span>Una nueva dimensión de la realidad</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/nube-capsula-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/nube-capsula-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/nube-capsula.avif" type="image/avif">
                             <source srcset="media/nube-capsula.webp" type="image/webp">
                             <img src="media/nube-capsula.png"
-                                alt="Cápsula individual de inmersión neuronal en un laboratorio futurista">
+                                alt="Cápsula individual de inmersión neuronal en un laboratorio futurista" loading="lazy">
                         </picture>
                         <span>Cápsula de inmersión neuronal</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/nube-neuronal-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/nube-neuronal-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/nube-neuronal.avif" type="image/avif">
                             <source srcset="media/nube-neuronal.webp" type="image/webp">
                             <img src="media/nube-neuronal.png"
-                                alt="Red neuronal artificial con conexiones luminosas e impulsos de energía">
+                                alt="Red neuronal artificial con conexiones luminosas e impulsos de energía" loading="lazy">
                         </picture>
                         <span>El universo de las conexiones</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/nube-mundo-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/nube-mundo-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/nube-mundo.avif" type="image/avif">
                             <source srcset="media/nube-mundo.webp" type="image/webp">
                             <img src="media/nube-mundo.png"
-                                alt="Paisaje digital con islas flotantes y cascadas de partículas luminosas">
+                                alt="Paisaje digital con islas flotantes y cascadas de partículas luminosas" loading="lazy">
                         </picture>
                         <span>Mundos más allá de la imaginación</span>
                     </div>
@@ -237,7 +254,7 @@
                     <p class="detail__reservation-price">Desde 190 créditos por persona</p>
                     <p><i class="ri-star-fill"></i> 4,9 · 108 reseñas</p>
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
-                    <form class="reservation-form" action="ticket-nube.html" data-price="190">
+                    <form class="reservation-form" action="ticket-nube.html" method="get" data-price="190">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -268,7 +285,7 @@
                                 <span>Total</span>
                                 <p class="reservation-summary__total">380 créditos</p>
                             </div>
-                            <button type="submit" class="btn btn--primary">
+                            <button type="submit" class="btn btn--primary" title="Confirmar la reserva de la experiencia">
                                 Confirmar reserva
                             </button>
                         </div>
@@ -280,14 +297,16 @@
         <section class="similar">
             <div class="similar__block block">
                 <h2>Experiencias similares</h2>
-                <a class="link-return" href="explore-future.html"><i class="ri-arrow-left-line"></i>Ver todo el
+                <a class="link-return" href="explore-future.html" title="Ver el catálogo de experiencias del futuro"><i class="ri-arrow-left-line"></i>Ver todo el
                     catálogo</a>
                 <div class="similar__experiences">
-                    <a href="tokio.html" class="card-experience">
+                    <a href="tokio.html" title="Ver la experiencia: Visita Neo-Tokio en el año 3000" class="card-experience">
                         <picture>
+                            <source srcset="media/neo-tokio-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/neo-tokio-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/neo-tokio.avif" type="image/avif">
                             <source srcset="media/neo-tokio.webp" type="image/webp">
-                            <img src="media/neo-tokio.png" alt="Ciudad futurista de Neo-Tokio">
+                            <img src="media/neo-tokio.png" alt="Ciudad futurista de Neo-Tokio" loading="lazy">
                         </picture>
                         <span>Neo-Tokio · 3000</span>
                         <h3>Visita Neo-Tokio en el año 3000</h3>
@@ -295,11 +314,13 @@
                         <p>220 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="kepler.html" class="card-experience">
+                    <a href="kepler.html" title="Ver la experiencia: Safari geológico en Kepler-9" class="card-experience">
                         <picture>
+                            <source srcset="media/kepler-safari-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/kepler-safari-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/kepler-safari.avif" type="image/avif">
                             <source srcset="media/kepler-safari.webp" type="image/webp">
-                            <img src="media/kepler-safari.png" alt="Paisaje extraterrestre de Kepler-9">
+                            <img src="media/kepler-safari.png" alt="Paisaje extraterrestre de Kepler-9" loading="lazy">
                         </picture>
                         <span>Kepler-9 · 3260</span>
                         <h3>Safari geológico en Kepler-9</h3>
@@ -315,31 +336,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="explore-future.html">Experiencias</a></li>
-                    <li><a href="future.html#como-funciona">Cómo funciona</a></li>
-                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Experiencias</a></li>
+                    <li><a href="future.html#como-funciona" title="Ver cómo funcionan los viajes al futuro">Cómo funciona</a></li>
+                    <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>

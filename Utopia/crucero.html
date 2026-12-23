@@ -22,6 +22,10 @@
         content="Descubre Saturno a bordo de una nave espacial de lujo en una travesía inolvidable.">
     <meta name="twitter:image"
         content="https://utopia-cei.vercel.app/media/crucero.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
@@ -32,24 +36,27 @@
     <!-- Header -->
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="future.html">Inicio</a></li>
-                <li><a href="explore-future.html">Experiencias</a></li>
-                <li><a href="future.html#como-funciona">Cómo funciona</a></li>
-                <li><a href="#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="future.html" title="Ir a la página principal del futuro">Inicio</a></li>
+                <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Experiencias</a></li>
+                <li><a href="future.html#como-funciona" title="Ver cómo funcionan los viajes al futuro">Cómo funciona</a></li>
+                <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html">PASADO</a>
-                <a href="future.html" aria-current="true">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro" aria-current="true">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
     <main>
         <!-- Hero -->
         <section class="hero-detail">
             <div class="hero-detail__block block">
-                <a class="link-return" href="explore-future.html"><i class="ri-arrow-left-line"></i>Volver al
+                <a class="link-return" href="explore-future.html" title="Ver el catálogo de experiencias del futuro"><i class="ri-arrow-left-line"></i>Volver al
                     catálogo</a>
                 <h1>Crucero estelar por Saturno</h1>
                 <div class="hero-detail__info">
@@ -78,46 +85,56 @@
                 <h2>Galería de la experiencia</h2>
                 <div class="gallery__main">
                     <picture>
+                        <source srcset="media/crucero-saturno-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                        <source srcset="media/crucero-saturno-mobile.webp" media="(max-width: 768px)" type="image/webp">
                         <source srcset="media/crucero-saturno.avif" type="image/avif">
                         <source srcset="media/crucero-saturno.webp" type="image/webp">
                         <img src="media/crucero-saturno.png"
-                            alt="Nave espacial de lujo viajando cerca de los anillos de Saturno">
+                            alt="Nave espacial de lujo viajando cerca de los anillos de Saturno" loading="lazy">
                     </picture>
                     <span>Una travesía entre las estrellas · Saturno, 3120</span>
                 </div>
                 <div class="gallery__grid">
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/crucero-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/crucero-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/crucero.avif" type="image/avif">
                             <source srcset="media/crucero.webp" type="image/webp">
-                            <img src="media/crucero.png" alt="Crucero espacial en las proximidades de Saturno">
+                            <img src="media/crucero.png" alt="Crucero espacial en las proximidades de Saturno" loading="lazy">
                         </picture>
                         <span>El comienzo de la travesía</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/crucero-suite-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/crucero-suite-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/crucero-suite.avif" type="image/avif">
                             <source srcset="media/crucero-suite.webp" type="image/webp">
                             <img src="media/crucero-suite.png"
-                                alt="Suite de lujo con vistas panorámicas a los anillos de Saturno">
+                                alt="Suite de lujo con vistas panorámicas a los anillos de Saturno" loading="lazy">
                         </picture>
                         <span>Suite con vistas al universo</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/crucero-observatorio-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/crucero-observatorio-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/crucero-observatorio.avif" type="image/avif">
                             <source srcset="media/crucero-observatorio.webp" type="image/webp">
                             <img src="media/crucero-observatorio.png"
-                                alt="Viajeros observando Saturno desde una cúpula panorámica de la nave">
+                                alt="Viajeros observando Saturno desde una cúpula panorámica de la nave" loading="lazy">
                         </picture>
                         <span>Observatorio estelar</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/crucero-spa-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/crucero-spa-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/crucero-spa.avif" type="image/avif">
                             <source srcset="media/crucero-spa.webp" type="image/webp">
                             <img src="media/crucero-spa.png"
-                                alt="Centro de bienestar futurista con piscina y vistas al espacio">
+                                alt="Centro de bienestar futurista con piscina y vistas al espacio" loading="lazy">
                         </picture>
                         <span>Bienestar entre las estrellas</span>
                     </div>
@@ -236,7 +253,7 @@
                     <p class="detail__reservation-price">Desde 500 créditos por persona</p>
                     <p><i class="ri-star-fill"></i> 4,9 · 156 reseñas</p>
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
-                    <form class="reservation-form" action="ticket-crucero.html" data-price="500">
+                    <form class="reservation-form" action="ticket-crucero.html" method="get" data-price="500">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -267,7 +284,7 @@
                                 <span>Total</span>
                                 <p class="reservation-summary__total">1.000 créditos</p>
                             </div>
-                            <button type="submit" class="btn btn--primary">
+                            <button type="submit" class="btn btn--primary" title="Confirmar la reserva de la experiencia">
                                 Confirmar reserva
                             </button>
                         </div>
@@ -279,14 +296,16 @@
         <section class="similar">
             <div class="similar__block block">
                 <h2>Experiencias similares</h2>
-                <a class="link-return" href="explore-future.html"><i class="ri-arrow-left-line"></i>Ver todo el
+                <a class="link-return" href="explore-future.html" title="Ver el catálogo de experiencias del futuro"><i class="ri-arrow-left-line"></i>Ver todo el
                     catálogo</a>
                 <div class="similar__experiences">
-                    <a href="titan.html" class="card-experience">
+                    <a href="titan.html" title="Ver la experiencia: Cena con gravedad cero en Titán" class="card-experience">
                         <picture>
+                            <source srcset="media/titan-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/titan-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/titan.avif" type="image/avif">
                             <source srcset="media/titan.webp" type="image/webp">
-                            <img src="media/titan.png" alt="Cena con gravedad cero en Titán">
+                            <img src="media/titan.png" alt="Cena con gravedad cero en Titán" loading="lazy">
                         </picture>
                         <span>Titán · 2450</span>
                         <h3>Cena con gravedad cero en Titán</h3>
@@ -294,11 +313,13 @@
                         <p>280 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="marte.html" class="card-experience">
+                    <a href="marte.html" title="Ver la experiencia: Una noche en Marte" class="card-experience">
                         <picture>
+                            <source srcset="media/marte-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/marte-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/marte.avif" type="image/avif">
                             <source srcset="media/marte.webp" type="image/webp">
-                            <img src="media/marte.png" alt="Alojamiento futurista en Marte">
+                            <img src="media/marte.png" alt="Alojamiento futurista en Marte" loading="lazy">
                         </picture>
                         <span>Marte · 2140</span>
                         <h3>Una noche en Marte</h3>
@@ -314,31 +335,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="explore-future.html">Experiencias</a></li>
-                    <li><a href="future.html#como-funciona">Cómo funciona</a></li>
-                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Experiencias</a></li>
+                    <li><a href="future.html#como-funciona" title="Ver cómo funcionan los viajes al futuro">Cómo funciona</a></li>
+                    <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>

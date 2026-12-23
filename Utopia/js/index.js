@@ -1,3 +1,32 @@
+// Menú móvil
+
+const header = document.querySelector(".header");
+const menuButton = document.querySelector(".header__toggle");
+const menuLinks = document.querySelectorAll(".header__links a");
+
+function toggleMenu() {
+    header.classList.toggle("header--open");
+
+    if (header.classList.contains("header--open")) {
+        menuButton.setAttribute("aria-expanded", "true");
+    } else {
+        menuButton.setAttribute("aria-expanded", "false");
+    }
+}
+
+function closeMenu() {
+    header.classList.remove("header--open");
+    menuButton.setAttribute("aria-expanded", "false");
+}
+
+if (menuButton) {
+    menuButton.addEventListener("click", toggleMenu);
+
+    menuLinks.forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+}
+
 // Buscador y filtros de experiencias
 
 const searchForm = document.querySelector(".search-form");
@@ -127,10 +156,12 @@ if (ticketName) {
 
 const downloadButton = document.querySelector(".ticket__download");
 
+function handleDownload() {
+    window.print();
+}
+
 if (downloadButton) {
-    downloadButton.addEventListener("click", function() {
-        window.print();
-    });
+    downloadButton.addEventListener("click", handleDownload);
 }
 
 
@@ -139,9 +170,11 @@ if (downloadButton) {
 
 const shareButton = document.querySelector(".ticket__share");
 
+function handleShare() {
+    navigator.clipboard.writeText(window.location.href);
+    alert("Enlace del billete copiado.");
+}
+
 if (shareButton) {
-    shareButton.addEventListener("click", function() {
-        navigator.clipboard.writeText(window.location.href);
-        alert("Enlace del billete copiado.");
-    });
+    shareButton.addEventListener("click", handleShare);
 }

@@ -4,19 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UTOPÍA | Reserva confirmada</title>
-    <meta name="title" content="UTOPÍA | Reserva confirmada">
+    <title>UTOPÍA | Reserva confirmada - Neo-Tokio</title>
+    <meta name="title" content="UTOPÍA | Reserva confirmada - Neo-Tokio">
     <meta name="description" content="Tu reserva para visitar Neo-Tokio en el año 3000 ha sido confirmada.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://utopia-cei.vercel.app/ticket-tokio.html">
-    <meta property="og:title" content="UTOPÍA | Reserva confirmada">
+    <meta property="og:title" content="UTOPÍA | Reserva confirmada - Neo-Tokio">
     <meta property="og:description" content="Tu billete temporal para descubrir la ciudad del futuro en el año 3000.">
     <meta property="og:image" content="https://utopia-cei.vercel.app/media/tokio-ticket.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://utopia-cei.vercel.app/ticket-tokio.html">
-    <meta name="twitter:title" content="UTOPÍA | Reserva confirmada">
+    <meta name="twitter:title" content="UTOPÍA | Reserva confirmada - Neo-Tokio">
     <meta name="twitter:description" content="Tu billete temporal para descubrir la ciudad del futuro en el año 3000.">
     <meta name="twitter:image" content="https://utopia-cei.vercel.app/media/tokio-ticket.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
@@ -27,17 +31,20 @@
     <!-- Header -->
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="future.html">Inicio</a></li>
-                <li><a href="explore-future.html">Experiencias</a></li>
-                <li><a href="future.html#como-funciona">Cómo funciona</a></li>
-                <li><a href="future.html#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="future.html" title="Ir a la página principal del futuro">Inicio</a></li>
+                <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Experiencias</a></li>
+                <li><a href="future.html#como-funciona" title="Ver cómo funcionan los viajes al futuro">Cómo funciona</a></li>
+                <li><a href="future.html#preguntas-frecuentes" title="Ir a las preguntas frecuentes del futuro">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html">PASADO</a>
-                <a href="future.html" aria-current="true">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro" aria-current="true">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
     <main>
@@ -55,6 +62,8 @@
                 <div class="ticket__card">
                     <h2 class="ticket__title">Billete de acceso temporal</h2>
                     <picture>
+                        <source srcset="media/tokio-ticket-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                        <source srcset="media/tokio-ticket-mobile.webp" media="(max-width: 768px)" type="image/webp">
                         <source srcset="media/tokio-ticket.avif" type="image/avif">
                         <source srcset="media/tokio-ticket.webp" type="image/webp">
                         <img src="media/tokio-ticket.png" alt="Interfaz holográfica con un mapa urbano de Neo-Tokio">
@@ -116,9 +125,9 @@
                     </div>
                     <!-- PEC5: Implementación de la descarga y la opción de compartir el billete mediante JavaScript -->
                     <div class="ticket__actions">
-                        <button type="button" class="btn btn--secondary btn--small ticket__download">Descargar</button>
-                        <button type="button" class="btn btn--secondary btn--small ticket__share">Compartir</button>
-                        <a href="explore-future.html" class="btn btn--primary">Explorar más experiencias</a>
+                        <button type="button" class="btn btn--secondary btn--small ticket__download" title="Descargar el billete o guardarlo en PDF">Descargar</button>
+                        <button type="button" class="btn btn--secondary btn--small ticket__share" title="Copiar el enlace del billete">Compartir</button>
+                        <a href="explore-future.html" title="Ver el catálogo de experiencias del futuro" class="btn btn--primary">Explorar más experiencias</a>
                     </div>
                 </div>
             </div>
@@ -128,31 +137,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="explore-future.html">Experiencias</a></li>
-                    <li><a href="future.html#como-funciona">Cómo funciona</a></li>
-                    <li><a href="future.html#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Experiencias</a></li>
+                    <li><a href="future.html#como-funciona" title="Ver cómo funcionan los viajes al futuro">Cómo funciona</a></li>
+                    <li><a href="future.html#preguntas-frecuentes" title="Ir a las preguntas frecuentes del futuro">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>

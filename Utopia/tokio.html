@@ -20,6 +20,10 @@
     <meta name="twitter:description" content="Descubre una ciudad futurista donde la gravedad ya no es un límite.">
     <meta name="twitter:image"
         content="https://utopia-cei.vercel.app/media/neo-tokio.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
@@ -30,24 +34,27 @@
     <!-- Header -->
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="future.html">Inicio</a></li>
-                <li><a href="explore-future.html">Experiencias</a></li>
-                <li><a href="future.html#como-funciona">Cómo funciona</a></li>
-                <li><a href="#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="future.html" title="Ir a la página principal del futuro">Inicio</a></li>
+                <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Experiencias</a></li>
+                <li><a href="future.html#como-funciona" title="Ver cómo funcionan los viajes al futuro">Cómo funciona</a></li>
+                <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html">PASADO</a>
-                <a href="future.html" aria-current="true">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro" aria-current="true">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
     <main>
         <!-- Hero -->
         <section class="hero-detail">
             <div class="hero-detail__block block">
-                <a class="link-return" href="explore-future.html"><i class="ri-arrow-left-line"></i>Volver al
+                <a class="link-return" href="explore-future.html" title="Ver el catálogo de experiencias del futuro"><i class="ri-arrow-left-line"></i>Volver al
                     catálogo</a>
                 <h1>Visita Neo-Tokio en el año 3000</h1>
                 <div class="hero-detail__info">
@@ -76,45 +83,55 @@
                 <h2>Galería de la experiencia</h2>
                 <div class="gallery__main">
                     <picture>
+                        <source srcset="media/tokio-ciudad-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                        <source srcset="media/tokio-ciudad-mobile.webp" media="(max-width: 768px)" type="image/webp">
                         <source srcset="media/tokio-ciudad.avif" type="image/avif">
                         <source srcset="media/tokio-ciudad.webp" type="image/webp">
-                        <img src="media/tokio-ciudad.png" alt="Vista panorámica de la ciudad futurista de Neo-Tokio">
+                        <img src="media/tokio-ciudad.png" alt="Vista panorámica de la ciudad futurista de Neo-Tokio" loading="lazy">
                     </picture>
                     <span>La ciudad del mañana · Neo-Tokio, 3000</span>
                 </div>
                 <div class="gallery__grid">
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/neo-tokio-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/neo-tokio-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/neo-tokio.avif" type="image/avif">
                             <source srcset="media/neo-tokio.webp" type="image/webp">
-                            <img src="media/neo-tokio.png" alt="Arquitectura futurista de Neo-Tokio en el año 3000">
+                            <img src="media/neo-tokio.png" alt="Arquitectura futurista de Neo-Tokio en el año 3000" loading="lazy">
                         </picture>
                         <span>Una metrópolis sin límites</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/tokio-calles-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/tokio-calles-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/tokio-calles.avif" type="image/avif">
                             <source srcset="media/tokio-calles.webp" type="image/webp">
                             <img src="media/tokio-calles.png"
-                                alt="Calles de Neo-Tokio iluminadas con tecnología holográfica">
+                                alt="Calles de Neo-Tokio iluminadas con tecnología holográfica" loading="lazy">
                         </picture>
                         <span>Las calles del futuro</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/tokio-transporte-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/tokio-transporte-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/tokio-transporte.avif" type="image/avif">
                             <source srcset="media/tokio-transporte.webp" type="image/webp">
                             <img src="media/tokio-transporte.png"
-                                alt="Interior de un vehículo de transporte magnético futurista">
+                                alt="Interior de un vehículo de transporte magnético futurista" loading="lazy">
                         </picture>
                         <span>Movilidad sin gravedad</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/tokio-jardines-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/tokio-jardines-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/tokio-jardines.avif" type="image/avif">
                             <source srcset="media/tokio-jardines.webp" type="image/webp">
                             <img src="media/tokio-jardines.png"
-                                alt="Jardines suspendidos entre los rascacielos de Neo-Tokio">
+                                alt="Jardines suspendidos entre los rascacielos de Neo-Tokio" loading="lazy">
                         </picture>
                         <span>Naturaleza y tecnología</span>
                     </div>
@@ -233,7 +250,7 @@
                     <p class="detail__reservation-price">Desde 220 créditos por persona</p>
                     <p><i class="ri-star-fill"></i> 4,9 · 142 reseñas</p>
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
-                    <form class="reservation-form" action="ticket-tokio.html" data-price="220">
+                    <form class="reservation-form" action="ticket-tokio.html" method="get" data-price="220">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -264,7 +281,7 @@
                                 <span>Total</span>
                                 <p class="reservation-summary__total">440 créditos</p>
                             </div>
-                            <button type="submit" class="btn btn--primary">
+                            <button type="submit" class="btn btn--primary" title="Confirmar la reserva de la experiencia">
                                 Confirmar reserva
                             </button>
                         </div>
@@ -276,14 +293,16 @@
         <section class="similar">
             <div class="similar__block block">
                 <h2>Experiencias similares</h2>
-                <a class="link-return" href="explore-future.html"><i class="ri-arrow-left-line"></i>Ver todo el
+                <a class="link-return" href="explore-future.html" title="Ver el catálogo de experiencias del futuro"><i class="ri-arrow-left-line"></i>Ver todo el
                     catálogo</a>
                 <div class="similar__experiences">
-                    <a href="marte.html" class="card-experience">
+                    <a href="marte.html" title="Ver la experiencia: Una noche en Marte" class="card-experience">
                         <picture>
+                            <source srcset="media/marte-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/marte-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/marte.avif" type="image/avif">
                             <source srcset="media/marte.webp" type="image/webp">
-                            <img src="media/marte.png" alt="Una noche en Marte">
+                            <img src="media/marte.png" alt="Una noche en Marte" loading="lazy">
                         </picture>
                         <span>Marte · 2140</span>
                         <h3>Una noche en Marte</h3>
@@ -291,11 +310,13 @@
                         <p>300 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="kepler.html" class="card-experience">
+                    <a href="kepler.html" title="Ver la experiencia: Safari geológico en Kepler-9" class="card-experience">
                         <picture>
+                            <source srcset="media/kepler-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/kepler-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/kepler.avif" type="image/avif">
                             <source srcset="media/kepler.webp" type="image/webp">
-                            <img src="media/kepler.png" alt="Exploración del planeta Kepler-9">
+                            <img src="media/kepler.png" alt="Exploración del planeta Kepler-9" loading="lazy">
                         </picture>
                         <span>Kepler-9 · 3260</span>
                         <h3>Explora Kepler-9</h3>
@@ -311,31 +332,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="explore-future.html">Experiencias</a></li>
-                    <li><a href="future.html#como-funciona">Cómo funciona</a></li>
-                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Experiencias</a></li>
+                    <li><a href="future.html#como-funciona" title="Ver cómo funcionan los viajes al futuro">Cómo funciona</a></li>
+                    <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>

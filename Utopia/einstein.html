@@ -21,6 +21,10 @@
         content="Descubre una nueva forma de entender el universo junto a Albert Einstein.">
     <meta name="twitter:image"
         content="https://utopia-cei.vercel.app/media/einstein.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/utopia-favicon.svg" type="image/svg+xml">
@@ -31,24 +35,27 @@
     <!-- Header -->
     <header class="header">
         <nav class="header__nav">
-            <a class="logo-link" href="index.html">UTOPÍA</a>
+            <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
             <ul class="header__links">
-                <li><a href="past.html">Inicio</a></li>
-                <li><a href="explore-past.html">Experiencias</a></li>
-                <li><a href="past.html#como-funciona">Cómo funciona</a></li>
-                <li><a href="#preguntas-frecuentes">Preguntas</a></li>
+                <li><a href="past.html" title="Ir a la página principal del pasado">Inicio</a></li>
+                <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Experiencias</a></li>
+                <li><a href="past.html#como-funciona" title="Ver cómo funcionan los viajes al pasado">Cómo funciona</a></li>
+                <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas</a></li>
             </ul>
             <div class="era-switch">
-                <a href="past.html" aria-current="true">PASADO</a>
-                <a href="future.html">FUTURO</a>
+                <a href="past.html" title="Ir a la página principal del pasado" aria-current="true">PASADO</a>
+                <a href="future.html" title="Ir a la página principal del futuro">FUTURO</a>
             </div>
+            <button class="header__toggle" type="button" title="Abrir el menú de navegación" aria-label="Menú" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+            </button>
         </nav>
     </header>
     <main>
         <!-- Hero -->
         <section class="hero-detail">
             <div class="hero-detail__block block">
-                <a class="link-return" href="explore-past.html"><i class="ri-arrow-left-line"></i>Volver al catálogo</a>
+                <a class="link-return" href="explore-past.html" title="Ver el catálogo de experiencias del pasado"><i class="ri-arrow-left-line"></i>Volver al catálogo</a>
                 <h1>Asiste a una clase con Albert Einstein</h1>
                 <div class="hero-detail__info">
                     <div class="hero-detail__item">
@@ -76,45 +83,55 @@
                 <h2>Galería de la experiencia</h2>
                 <div class="gallery__main">
                     <picture>
+                        <source srcset="media/einstein-aula-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                        <source srcset="media/einstein-aula-mobile.webp" media="(max-width: 768px)" type="image/webp">
                         <source srcset="media/einstein-aula.avif" type="image/avif">
                         <source srcset="media/einstein-aula.webp" type="image/webp">
                         <img src="media/einstein-aula.png"
-                            alt="Albert Einstein impartiendo una clase en un aula universitaria de Berlín">
+                            alt="Albert Einstein impartiendo una clase en un aula universitaria de Berlín" loading="lazy">
                     </picture>
                     <span>Aula universitaria · Berlín, 1921</span>
                 </div>
                 <div class="gallery__grid">
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/einstein-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/einstein-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/einstein.avif" type="image/avif">
                             <source srcset="media/einstein.webp" type="image/webp">
-                            <img src="media/einstein.png" alt="Albert Einstein durante una clase de física">
+                            <img src="media/einstein.png" alt="Albert Einstein durante una clase de física" loading="lazy">
                         </picture>
                         <span>El genio de la física</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/einstein-pizarra-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/einstein-pizarra-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/einstein-pizarra.avif" type="image/avif">
                             <source srcset="media/einstein-pizarra.webp" type="image/webp">
                             <img src="media/einstein-pizarra.png"
-                                alt="Pizarra con ecuaciones matemáticas y diagramas de física">
+                                alt="Pizarra con ecuaciones matemáticas y diagramas de física" loading="lazy">
                         </picture>
                         <span>Las ecuaciones del universo</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/einstein-despacho-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/einstein-despacho-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/einstein-despacho.avif" type="image/avif">
                             <source srcset="media/einstein-despacho.webp" type="image/webp">
                             <img src="media/einstein-despacho.png"
-                                alt="Despacho de un científico con libros y documentos de investigación">
+                                alt="Despacho de un científico con libros y documentos de investigación" loading="lazy">
                         </picture>
                         <span>El espacio de las grandes ideas</span>
                     </div>
                     <div class="gallery__card">
                         <picture>
+                            <source srcset="media/berlin-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/berlin-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/berlin.avif" type="image/avif">
                             <source srcset="media/berlin.webp" type="image/webp">
-                            <img src="media/berlin.png" alt="Calles de Berlín con tranvías y automóviles de 1921">
+                            <img src="media/berlin.png" alt="Calles de Berlín con tranvías y automóviles de 1921" loading="lazy">
                         </picture>
                         <span>Berlín a principios del siglo XX</span>
                     </div>
@@ -234,7 +251,7 @@
                     <p class="detail__reservation-price">Desde 250 créditos por persona</p>
                     <p><i class="ri-star-fill"></i> 4,9 · 136 reseñas</p>
                     <!-- PEC5: Cálculo dinámico del precio y actualización de los datos del billete mediante JavaScript -->
-                    <form class="reservation-form" action="ticket-einstein.html" data-price="250">
+                    <form class="reservation-form" action="ticket-einstein.html" method="get" data-price="250">
                         <div class="form-field">
                             <label for="name">Nombre del viajero</label>
                             <input type="text" id="name" name="name" placeholder="Tu nombre" required>
@@ -265,7 +282,7 @@
                                 <span>Total</span>
                                 <p class="reservation-summary__total">500 créditos</p>
                             </div>
-                            <button type="submit" class="btn btn--primary">
+                            <button type="submit" class="btn btn--primary" title="Confirmar la reserva de la experiencia">
                                 Confirmar reserva
                             </button>
                         </div>
@@ -277,14 +294,16 @@
         <section class="similar">
             <div class="similar__block block">
                 <h2>Experiencias similares</h2>
-                <a class="link-return" href="explore-past.html"><i class="ri-arrow-left-line"></i>Ver todo el
+                <a class="link-return" href="explore-past.html" title="Ver el catálogo de experiencias del pasado"><i class="ri-arrow-left-line"></i>Ver todo el
                     catálogo</a>
                 <div class="similar__experiences">
-                    <a href="alejandria.html" class="card-experience">
+                    <a href="alejandria.html" title="Ver la experiencia: Lectura en la Gran Biblioteca de Alejandría" class="card-experience">
                         <picture>
+                            <source srcset="media/alejandria-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/alejandria-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/alejandria.avif" type="image/avif">
                             <source srcset="media/alejandria.webp" type="image/webp">
-                            <img src="media/alejandria.png" alt="Gran Biblioteca de Alejandría">
+                            <img src="media/alejandria.png" alt="Gran Biblioteca de Alejandría" loading="lazy">
                         </picture>
                         <span>Alejandría · 250 a. C.</span>
                         <h3>Lectura en la Gran Biblioteca de Alejandría</h3>
@@ -292,11 +311,13 @@
                         <p>140 créditos / persona</p>
                         <span class="btn btn--secondary btn--small">Ver experiencia</span>
                     </a>
-                    <a href="socrate.html" class="card-experience">
+                    <a href="socrate.html" title="Ver la experiencia: Diálogo filosófico con Sócrates" class="card-experience">
                         <picture>
+                            <source srcset="media/socrate-mobile.avif" media="(max-width: 768px)" type="image/avif">
+                            <source srcset="media/socrate-mobile.webp" media="(max-width: 768px)" type="image/webp">
                             <source srcset="media/socrate.avif" type="image/avif">
                             <source srcset="media/socrate.webp" type="image/webp">
-                            <img src="media/socrate.png" alt="Diálogo filosófico con Sócrates">
+                            <img src="media/socrate.png" alt="Diálogo filosófico con Sócrates" loading="lazy">
                         </picture>
                         <span>Atenas · 420 a. C.</span>
                         <h3>Diálogo filosófico con Sócrates</h3>
@@ -312,31 +333,31 @@
     <footer class="footer section">
         <div class="footer__block block">
             <div class="footer__info">
-                <a class="logo-link" href="index.html">UTOPÍA</a>
+                <a class="logo-link" href="index.html" title="Volver a la portada de UTOPÍA">UTOPÍA</a>
                 <p>Viajes temporales</p>
                 <p>Lo imposible también se reserva.</p>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">EXPLORA</h2>
                 <ul>
-                    <li><a href="explore-past.html">Experiencias</a></li>
-                    <li><a href="past.html#como-funciona">Cómo funciona</a></li>
-                    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Experiencias</a></li>
+                    <li><a href="past.html#como-funciona" title="Ver cómo funcionan los viajes al pasado">Cómo funciona</a></li>
+                    <li><a href="#preguntas-frecuentes" title="Ir a las preguntas frecuentes">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">UTOPÍA</h2>
                 <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="past.html">Pasado</a></li>
-                    <li><a href="future.html">Futuro</a></li>
+                    <li><a href="index.html" title="Volver a la portada de UTOPÍA">Inicio</a></li>
+                    <li><a href="past.html" title="Ir a la página principal del pasado">Pasado</a></li>
+                    <li><a href="future.html" title="Ir a la página principal del futuro">Futuro</a></li>
                 </ul>
             </div>
             <div class="footer__social">
                 <h2 class="footer__title">CATÁLOGOS</h2>
                 <ul>
-                    <li><a href="explore-past.html">Pasado</a></li>
-                    <li><a href="explore-future.html">Futuro</a></li>
+                    <li><a href="explore-past.html" title="Ver el catálogo de experiencias del pasado">Pasado</a></li>
+                    <li><a href="explore-future.html" title="Ver el catálogo de experiencias del futuro">Futuro</a></li>
                 </ul>
             </div>
         </div>
