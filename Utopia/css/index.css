@@ -1,3 +1,5 @@
+/* Revisión final con ayuda de la IA (Claude): estados :active y menú móvil */
+
 :root {
     /* Typography */
     /* ========HOME======== */
@@ -593,7 +595,7 @@ button {
 .era-switch a[aria-current="true"] {
     background-color: var(--color-accent);
     color: var(--color-text);
-}
+}/* Menú móvil: botón creado con ayuda de la IA */
 
 .header__toggle {
     display: none;

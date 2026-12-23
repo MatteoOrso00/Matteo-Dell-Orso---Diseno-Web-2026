@@ -1,4 +1,4 @@
-// Menú móvil
+// Menú móvil (creado con ayuda de la IA en la revisión final)
 
 const header = document.querySelector(".header");
 const menuButton = document.querySelector(".header__toggle");
