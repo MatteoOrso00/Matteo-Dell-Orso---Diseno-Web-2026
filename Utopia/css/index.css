@@ -629,7 +629,6 @@ button {
 }
 
 .hero__block picture {
-    animation: fade-up 1.2s ease 0.3s backwards;
     width: 50%;
 }
 
@@ -639,7 +638,6 @@ button {
     align-items: flex-start;
     gap: var(--space-l);
     width: 50%;
-    animation: fade-up 1s ease;
 }
 
 .hero__stats {
