@@ -1454,7 +1454,7 @@ button {
         flex-direction: column;
         gap: var(--space-s);
         padding-top: var(--space-s);
-    }
+    }    /* Menú móvil abierto, con ayuda de la IA */
 
     .header--open .header__links {
         display: flex;
